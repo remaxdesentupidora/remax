@@ -66,7 +66,8 @@
 			"Tucum",
 			"Vila Garcês",
 			"Zona Rural"
-		]
+		],
+		"pagina": true
 	},
 	{
 		"id": "iguape",
@@ -92,6 +93,14 @@
 			"Retiro das Caravelas",
 			"Rocio",
 			"Vila Cabana"
-		]
+		],
+		"pagina": true
+	},
+	{
+		"id": "sete-barras",
+		"nome": "Sete Barras",
+		"uf": "SP",
+		"sede": false,
+		"pagina": true
 	}
 ]

@@ -7,11 +7,11 @@ import ServiceCard from '../components/ServiceCard.astro';
 import CtaButtons from '../components/CtaButtons.astro';
 import { site, whatsappCidade } from '../config/site';
 
-/** Gera página só para cidades com lista de bairros confirmada pelo cliente. */
+/** Gera página só para cidades marcadas com `pagina` (dados confirmados pelo cliente). */
 export async function getStaticPaths() {
 	const cidades = await getCollection('cidades');
 	return cidades
-		.filter((c) => (c.data.bairros?.length ?? 0) > 0)
+		.filter((c) => c.data.pagina === true)
 		.map((cidade) => ({
 			params: { cidade: cidade.id },
 			props: { cidade },
@@ -31,7 +31,9 @@ const faqBase = (await getCollection('faq'))
 const faqs = [
 	{
 		pergunta: `A Remax atende todos os bairros de ${nome}?`,
-		resposta: `Sim. Atendemos todos os bairros de ${nome}, como ${bairros.slice(0, 4).join(', ')} e os demais da lista desta página.`,
+		resposta: bairros.length
+			? `Sim. Atendemos todos os bairros de ${nome}, como ${bairros.slice(0, 4).join(', ')} e os demais da lista desta página.`
+			: `Sim. Atendemos todos os bairros de ${nome}, no centro e na zona rural.`,
 	},
 	...faqBase.map((item) => ({ pergunta: item.data.pergunta, resposta: item.data.resposta })),
 ];
@@ -106,13 +108,23 @@ const faqJsonLd = {
 
 	<section class="section-space bg-slate-50" aria-labelledby="bairros-titulo">
 		<div class="container-site">
-			<SectionHeading id="bairros-titulo" title={`Bairros atendidos em ${nome}`} />
-			<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
-				Atendemos todos os bairros de {nome}, entre eles:
-			</p>
-			<ul class="mt-[var(--spacing-block)] grid list-none gap-x-6 gap-y-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
-				{bairros.map((bairro) => <li class="text-slate-800">{bairro}</li>)}
-			</ul>
+			<SectionHeading id="bairros-titulo" title={bairros.length > 0 ? `Bairros atendidos em ${nome}` : `Atendimento em ${nome}`} />
+			{
+				bairros.length > 0 ? (
+					<>
+						<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
+							Atendemos todos os bairros de {nome}, entre eles:
+						</p>
+						<ul class="mt-[var(--spacing-block)] grid list-none gap-x-6 gap-y-2 p-0 sm:grid-cols-2 lg:grid-cols-3">
+							{bairros.map((bairro) => <li class="text-slate-800">{bairro}</li>)}
+						</ul>
+					</>
+				) : (
+					<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
+						Atendemos todo o município de {nome}: todos os bairros, no centro e na zona rural.
+					</p>
+				)
+			}
 			<a
 				href={whatsappCidade(nome)}
 				target="_blank"
