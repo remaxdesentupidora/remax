@@ -9,25 +9,29 @@
 		"id": "cajati",
 		"nome": "Cajati",
 		"uf": "SP",
-		"sede": false
+		"sede": false,
+		"pagina": false
 	},
 	{
 		"id": "jacupiranga",
 		"nome": "Jacupiranga",
 		"uf": "SP",
-		"sede": false
+		"sede": false,
+		"pagina": false
 	},
 	{
 		"id": "miracatu",
 		"nome": "Miracatu",
 		"uf": "SP",
-		"sede": false
+		"sede": false,
+		"pagina": false
 	},
 	{
 		"id": "juquia",
 		"nome": "Juquiá",
 		"uf": "SP",
-		"sede": false
+		"sede": false,
+		"pagina": false
 	},
 	{
 		"id": "ilha-comprida",
@@ -67,13 +71,22 @@
 			"Vila Garcês",
 			"Zona Rural"
 		],
-		"pagina": true
+		"pagina": true,
+		"tempoChegada": "cerca de 1 hora"
 	},
 	{
 		"id": "iguape",
 		"nome": "Iguape",
 		"uf": "SP",
-		"sede": false
+		"sede": false,
+		"pagina": false
+	},
+	{
+		"id": "pariquera-acu",
+		"nome": "Pariquera-Açu",
+		"uf": "SP",
+		"sede": false,
+		"pagina": false
 	},
 	{
 		"id": "cananeia",
@@ -94,13 +107,15 @@
 			"Rocio",
 			"Vila Cabana"
 		],
-		"pagina": true
+		"pagina": true,
+		"tempoChegada": "cerca de 1 hora"
 	},
 	{
 		"id": "sete-barras",
 		"nome": "Sete Barras",
 		"uf": "SP",
 		"sede": false,
-		"pagina": true
+		"pagina": true,
+		"tempoChegada": "cerca de 1 hora"
 	}
 ]
