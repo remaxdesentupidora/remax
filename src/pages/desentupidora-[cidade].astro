@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
@@ -21,6 +22,10 @@ export async function getStaticPaths() {
 const { cidade } = Astro.props;
 const nome = cidade.data.nome;
 const bairros = cidade.data.bairros ?? [];
+const chegada = cidade.data.tempoChegada?.trim() ?? '';
+const problemas = (cidade.data.problemasComuns ?? []).filter((item) => item.trim());
+const foto = cidade.data.foto;
+const mostrarAtendimento = Boolean(chegada || problemas.length || foto);
 
 const servicos = (await getCollection('servicos')).sort((a, b) => a.data.ordem - b.data.ordem);
 
@@ -35,6 +40,14 @@ const faqs = [
 			? `Sim. Atendemos todos os bairros de ${nome}, como ${bairros.slice(0, 4).join(', ')} e os demais da lista desta página.`
 			: `Sim. Atendemos todos os bairros de ${nome}, no centro e na zona rural.`,
 	},
+	...(chegada
+		? [
+				{
+					pergunta: `Quanto tempo leva para chegar em ${nome}?`,
+					resposta: `Nosso tempo de chegada em ${nome} é de ${chegada}.`,
+				},
+			]
+		: []),
 	...faqBase.map((item) => ({ pergunta: item.data.pergunta, resposta: item.data.resposta })),
 ];
 
@@ -106,7 +119,43 @@ const faqJsonLd = {
 		</div>
 	</section>
 
-	<section class="section-space bg-slate-50" aria-labelledby="bairros-titulo">
+	{
+		mostrarAtendimento && (
+			<section class="section-space bg-slate-50" aria-labelledby="como-atendemos-titulo">
+				<div class="container-site">
+					<SectionHeading id="como-atendemos-titulo" title={`Como atendemos em ${nome}`} />
+					{chegada && (
+						<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">Nosso tempo de chegada em {nome} é de {chegada}.</p>
+					)}
+					{problemas.length > 0 && (
+						<ul class="mt-[var(--spacing-block)] grid list-none gap-y-2 p-0 sm:grid-cols-2">
+							{problemas.map((problema) => (
+								<li class="text-slate-800">{problema}</li>
+							))}
+						</ul>
+					)}
+					{foto && (
+						<div class="mt-[var(--spacing-block)] max-w-3xl">
+							<Image
+								src={foto}
+								alt={`Atendimento da Desentupidora Remax em ${nome}`}
+								width={foto.width}
+								height={foto.height}
+								format="webp"
+								quality="mid"
+								loading="lazy"
+								decoding="async"
+								sizes="(max-width: 768px) 100vw, 48rem"
+								class="h-auto w-full object-cover"
+							/>
+						</div>
+					)}
+				</div>
+			</section>
+		)
+	}
+
+	<section class:list={['section-space', mostrarAtendimento ? '' : 'bg-slate-50']} aria-labelledby="bairros-titulo">
 		<div class="container-site">
 			<SectionHeading id="bairros-titulo" title={bairros.length > 0 ? `Bairros atendidos em ${nome}` : `Atendimento em ${nome}`} />
 			{

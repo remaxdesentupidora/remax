@@ -25,15 +25,19 @@ const servicos = defineCollection({
 
 const cidades = defineCollection({
 	loader: file('src/data/cidades.json'),
-	schema: z.object({
-		id: z.string(),
-		nome: z.string(),
-		uf: z.string(),
-		sede: z.boolean(),
-		bairros: z.array(z.string()).optional(),
-		/** true = gera /desentupidora-<id>/ (lista de bairros opcional) */
-		pagina: z.boolean().optional(),
-	}),
+	schema: ({ image }) =>
+		z.object({
+			id: z.string(),
+			nome: z.string(),
+			uf: z.string(),
+			sede: z.boolean(),
+			bairros: z.array(z.string()).optional(),
+			/** true = gera /desentupidora-<id>/ (lista de bairros opcional) */
+			pagina: z.boolean().optional(),
+			tempoChegada: z.string().optional(),
+			problemasComuns: z.array(z.string()).optional(),
+			foto: image().optional(),
+		}),
 });
 
 const faq = defineCollection({
