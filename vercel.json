@@ -508,7 +508,7 @@
 		},
 		{
 			"source": "/desentupidora-em-sete-barras-atendimento-rapido-24{/}?",
-			"destination": "/area-de-atendimento/",
+			"destination": "/desentupidora-sete-barras/",
 			"statusCode": 301
 		}
 	]
