@@ -31,7 +31,6 @@ export const empresaId = `${site.url}/#empresa`;
 
 export type SiteConfig = typeof site;
 
-/** Link WhatsApp com mensagem específica da cidade */
 /** Link WhatsApp com mensagem específica do serviço */
 export function whatsappServico(nome: string): string {
 	return (
@@ -40,6 +39,7 @@ export function whatsappServico(nome: string): string {
 	);
 }
 
+/** Link WhatsApp com mensagem específica da cidade */
 export function whatsappCidade(nome: string): string {
 	return (
 		'https://wa.me/5513996202540?text=' +
