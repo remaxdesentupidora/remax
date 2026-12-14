@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build e auditoria pré-deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      # pnpm 10 lê o lockfileVersion 9.0 atual sem migrar o lockfile.
+      - name: Instalar pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 10
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Instalar dependências
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      # Varre dist/ (titles, canonical, links internos, JSON-LD, imagens)
+      # e falha se encontrar erro. Ver scripts/audit-predeploy.mjs.
+      - name: Auditoria pré-deploy
+        run: pnpm run audit:dist
