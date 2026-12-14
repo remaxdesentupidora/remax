@@ -6,7 +6,7 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import CtaButtons from '../components/CtaButtons.astro';
-import { site, whatsappCidade } from '../config/site';
+import { site, whatsappCidade, empresaId } from '../config/site';
 
 /** Gera página só para cidades marcadas com `pagina` (dados confirmados pelo cliente). */
 export async function getStaticPaths() {
@@ -77,6 +77,17 @@ const breadcrumbJsonLd = {
 	],
 };
 
+const serviceJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'Service',
+	name: `Desentupidora em ${nome} SP`,
+	serviceType: 'Desentupimento de vaso sanitário, pia e esgoto',
+	description: `Desentupimento 24 horas em ${nome} SP, com orçamento grátis e sem taxa de deslocamento.`,
+	url: pageUrl,
+	provider: { '@id': empresaId },
+	areaServed,
+};
+
 const faqJsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'FAQPage',
@@ -93,7 +104,7 @@ const faqJsonLd = {
 	description={`Desentupidora 24 horas em ${nome} SP. Atendemos todos os bairros: vaso sanitário, pia e esgoto. Orçamento grátis e sem taxa de deslocamento.`}
 	exactTitle={true}
 	areaServed={areaServed}
-	jsonLdExtra={[breadcrumbJsonLd, faqJsonLd]}
+	jsonLdExtra={[serviceJsonLd, breadcrumbJsonLd, faqJsonLd]}
 >
 	<section class="section-space" aria-labelledby="cidade-h1">
 		<div class="container-site">

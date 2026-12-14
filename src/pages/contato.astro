@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import CtaButtons from '../components/CtaButtons.astro';
-import { site } from '../config/site';
+import { site, empresaId } from '../config/site';
 
 const cidades = (await getCollection('cidades')).sort((a, b) => {
 	if (a.data.sede !== b.data.sede) return a.data.sede ? -1 : 1;
@@ -37,9 +37,8 @@ const contactJsonLd = {
 	name: `Contato | ${site.nome}`,
 	url: `${siteUrl}/contato/`,
 	mainEntity: {
-		'@type': 'Organization',
-		name: site.nome,
-		url: site.url,
+		// Mesma entidade do schema principal (BaseLayout).
+		'@id': empresaId,
 		contactPoint: {
 			'@type': 'ContactPoint',
 			telephone: site.telefoneE164,

@@ -5,7 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import ServiceCard from '../../components/ServiceCard.astro';
 import CtaButtons from '../../components/CtaButtons.astro';
-import { site } from '../../config/site';
+import { site, empresaId } from '../../config/site';
 
 export async function getStaticPaths() {
 	const servicos = await getCollection('servicos');
@@ -52,12 +52,8 @@ const serviceJsonLd = {
 	serviceType: servico.data.h1,
 	description: servico.data.description,
 	url: pageUrl,
-	provider: {
-		'@type': 'LocalBusiness',
-		name: site.nome,
-		telephone: site.telefoneE164,
-		url: site.url,
-	},
+	// Mesma entidade do schema principal (BaseLayout), sem duplicar LocalBusiness.
+	provider: { '@id': empresaId },
 	areaServed: cidades.map((cidade) => ({
 		'@type': 'City',
 		name: cidade.data.nome,
