@@ -16,7 +16,7 @@
 	--color-accent-hover: #c4222a;
 
 	--color-whatsapp: #25d366;
-	--color-whatsapp-hover: #1da851;
+	--color-whatsapp-hover: #0e7a3d; /* branco sobre ele: 5,43:1 (WCAG AA) */
 
 	--color-bg: #ffffff;
 	--color-text: #0f172a; /* slate-900 */
@@ -157,7 +157,7 @@
 	}
 
 	.btn-whatsapp:hover {
-		background-color: #178c44;
+		background-color: #0b6e35; /* branco sobre ele: 6,37:1 */
 		color: #ffffff;
 	}
 

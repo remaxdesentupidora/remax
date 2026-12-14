@@ -113,6 +113,8 @@ const faqJsonLd = {
 			</p>
 			<CtaButtons
 				class="mt-6"
+				origem="hero-cidade"
+				cidade={cidade.id}
 				whatsappLabel={`Pedir atendimento em ${nome}`}
 				phoneLabel={`Ligar ${site.telefone}`}
 			/>
@@ -179,6 +181,8 @@ const faqJsonLd = {
 				target="_blank"
 				rel="noopener noreferrer"
 				class="btn btn-whatsapp mt-6 w-full sm:w-auto"
+				data-cta-origem="bairros-cidade"
+				data-cidade={cidade.id}
 				aria-label={`Pedir atendimento em ${nome} pelo WhatsApp`}
 			>
 				Pedir atendimento em {nome}
@@ -222,7 +226,7 @@ const faqJsonLd = {
 	<section class="section-space bg-primary-50" aria-labelledby="cta-cidade-titulo">
 		<div class="container-site max-w-3xl text-center">
 			<h2 id="cta-cidade-titulo" class="text-slate-900">Entupiu em {nome}? Fale com a gente agora</h2>
-			<CtaButtons class="mt-6 justify-center" />
+			<CtaButtons class="mt-6 justify-center" origem="cta-final-cidade" cidade={cidade.id} />
 		</div>
 	</section>
 </BaseLayout>

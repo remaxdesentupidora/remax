@@ -157,7 +157,7 @@ const imagem = servico.data.imagem;
 							Fale com a Remax em Registro e região do Vale do Ribeira. Atendimento 24 horas,
 							orçamento grátis e sem taxa de deslocamento.
 						</p>
-						<CtaButtons class="mt-4" />
+						<CtaButtons class="mt-4" origem="cta-servico" servico={servico.id} />
 					</div>
 				)
 			}
@@ -173,7 +173,7 @@ const imagem = servico.data.imagem;
 				<p class="mt-2 text-slate-700">
 					Atendimento 24 horas em Registro e região do Vale do Ribeira.
 				</p>
-				<CtaButtons class="mt-4" />
+				<CtaButtons class="mt-4" origem="cta-final-servico" servico={servico.id} />
 			</div>
 		</div>
 	</article>

@@ -5,6 +5,8 @@ import { site } from '../config/site';
 import logo from '../assets/images/logo-desentupidora-remax.png';
 
 const year = new Date().getFullYear();
+// Botão de rever o consentimento só existe quando a medição está configurada.
+const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test((import.meta.env.PUBLIC_GTM_ID ?? '').trim());
 const cidades = (await getCollection('cidades')).sort((a, b) => {
 	if (a.data.sede !== b.data.sede) return a.data.sede ? -1 : 1;
 	return a.data.nome.localeCompare(b.data.nome, 'pt-BR');
@@ -37,6 +39,7 @@ const footerLinks = [
 			<p class="mt-3">
 				<a
 					href={`tel:${site.telefoneE164}`}
+					data-cta-origem="rodape"
 					class="font-bold text-slate-900 no-underline hover:text-primary"
 				>
 					{site.telefone}
@@ -88,6 +91,19 @@ const footerLinks = [
 							</a>
 						</li>
 					))
+				}
+				{
+					gtmAtivo && (
+						<li>
+							<button
+								type="button"
+								data-reabrir-consentimento
+								class="cursor-pointer text-sm font-medium text-slate-700 hover:text-primary"
+							>
+								Preferências de cookies
+							</button>
+						</li>
+					)
 				}
 			</ul>
 		</nav>

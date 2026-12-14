@@ -1,0 +1,169 @@
+---
+/**
+ * Medição (GTM) com consentimento LGPD.
+ *
+ * Sem PUBLIC_GTM_ID configurado (padrão), nenhum script do Google é
+ * carregado e o banner não aparece — o site fica igual ao atual.
+ * Com o ID configurado, o GTM só carrega após o aceite no banner
+ * (Consent Mode com padrão "denied").
+ *
+ * Os eventos de clique (click_whatsapp / click_telefone) são sempre
+ * registrados no dataLayer; sem GTM eles simplesmente não são enviados.
+ */
+const gtmId = (import.meta.env.PUBLIC_GTM_ID ?? '').trim();
+const gtmAtivo = /^GTM-[A-Z0-9]+$/i.test(gtmId);
+---
+
+<script is:inline>
+	// Eventos de conversão: clique em WhatsApp/telefone em qualquer página.
+	window.dataLayer = window.dataLayer || [];
+	document.addEventListener('click', function (event) {
+		var alvo = event.target;
+		var link = alvo && alvo.closest ? alvo.closest('a[href]') : null;
+		if (!link) return;
+		var href = link.getAttribute('href') || '';
+		var nomeEvento = null;
+		if (href.indexOf('https://wa.me/') === 0 || href.indexOf('https://api.whatsapp.com/') === 0) {
+			nomeEvento = 'click_whatsapp';
+		} else if (href.indexOf('tel:') === 0) {
+			nomeEvento = 'click_telefone';
+		}
+		if (!nomeEvento) return;
+
+		var dados = {
+			event: nomeEvento,
+			page_path: window.location.pathname,
+			cta_origem: link.getAttribute('data-cta-origem') || 'link',
+		};
+
+		var cidade = link.getAttribute('data-cidade');
+		var servico = link.getAttribute('data-servico');
+		// Contexto pela URL quando o link não traz data-cidade/data-servico.
+		var paginaCidade = window.location.pathname.match(/^\/desentupidora-([^/]+)\//);
+		if (!cidade && paginaCidade) cidade = paginaCidade[1];
+		var paginaServico = window.location.pathname.match(/^\/servicos\/([^/]+)\//);
+		if (!servico && paginaServico) servico = paginaServico[1];
+		if (cidade) dados.cidade = cidade;
+		if (servico) dados.servico = servico;
+
+		window.dataLayer.push(dados);
+	});
+</script>
+
+{
+	gtmAtivo && (
+		<div
+			id="banner-consentimento"
+			hidden
+			role="region"
+			aria-label="Consentimento de cookies"
+			class="fixed inset-x-4 bottom-4 z-[60] mx-auto max-w-md border border-slate-200 bg-bg p-5 shadow-[var(--shadow-soft)] sm:left-auto sm:right-5 sm:mx-0"
+		>
+			<p class="text-sm text-slate-700">
+				Usamos cookies de análise (Google Analytics, via Google Tag Manager) para entender
+				como o site é usado e melhorar o atendimento. Eles só são ativados com o seu
+				consentimento. Saiba mais na{' '}
+				<a href="/politica-de-privacidade/" class="font-bold text-primary">
+					Política de Privacidade
+				</a>
+				.
+			</p>
+			<div class="mt-4 flex flex-wrap gap-3">
+				<button type="button" id="consentimento-aceitar" class="btn btn-primary">
+					Aceitar
+				</button>
+				<button type="button" id="consentimento-recusar" class="btn btn-secondary">
+					Recusar
+				</button>
+			</div>
+		</div>
+	)
+}
+
+{
+	gtmAtivo && (
+		<script is:inline define:vars={{ gtmId }}>
+			(function () {
+				var CHAVE = 'remax-consentimento-analytics';
+				window.dataLayer = window.dataLayer || [];
+				function gtag() {
+					window.dataLayer.push(arguments);
+				}
+				// Consent Mode: tudo negado até o aceite (só analytics é liberado).
+				gtag('consent', 'default', {
+					ad_storage: 'denied',
+					ad_user_data: 'denied',
+					ad_personalization: 'denied',
+					analytics_storage: 'denied',
+				});
+
+				var gtmCarregado = false;
+				function carregarGtm() {
+					if (gtmCarregado) return;
+					gtmCarregado = true;
+					window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+					var script = document.createElement('script');
+					script.async = true;
+					script.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtmId;
+					document.head.appendChild(script);
+				}
+
+				function aceitar() {
+					try {
+						window.localStorage.setItem(CHAVE, 'aceito');
+					} catch (e) {}
+					gtag('consent', 'update', { analytics_storage: 'granted' });
+					carregarGtm();
+				}
+
+				function recusar() {
+					try {
+						window.localStorage.setItem(CHAVE, 'recusado');
+					} catch (e) {}
+					gtag('consent', 'update', { analytics_storage: 'denied' });
+				}
+
+				var banner = document.getElementById('banner-consentimento');
+				function mostrarBanner() {
+					if (banner) banner.hidden = false;
+				}
+				function esconderBanner() {
+					if (banner) banner.hidden = true;
+				}
+
+				var escolha = null;
+				try {
+					escolha = window.localStorage.getItem(CHAVE);
+				} catch (e) {}
+
+				if (escolha === 'aceito') {
+					aceitar();
+				} else if (escolha !== 'recusado') {
+					mostrarBanner();
+				}
+
+				var btnAceitar = document.getElementById('consentimento-aceitar');
+				if (btnAceitar) {
+					btnAceitar.addEventListener('click', function () {
+						aceitar();
+						esconderBanner();
+					});
+				}
+				var btnRecusar = document.getElementById('consentimento-recusar');
+				if (btnRecusar) {
+					btnRecusar.addEventListener('click', function () {
+						recusar();
+						esconderBanner();
+					});
+				}
+				// "Preferências de cookies" no rodapé reabre o banner.
+				document.addEventListener('click', function (event) {
+					var alvo = event.target;
+					if (alvo && alvo.closest && alvo.closest('[data-reabrir-consentimento]')) {
+						mostrarBanner();
+					}
+				});
+			})();
+		</script>
+	)
+}
