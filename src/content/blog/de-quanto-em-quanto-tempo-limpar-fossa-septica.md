@@ -78,4 +78,4 @@ Um aviso importante: não tente abrir e limpar a fossa por conta própria. O int
 - Não ligue calhas e água de chuva na rede de esgoto e mantenha as tampas bem vedadas.
 - Anote a data de cada limpeza para prever a próxima.
 
-Se você percebeu os sinais de fossa cheia — ou simplesmente não lembra quando foi a última limpeza —, a Desentupidora Remax atende Registro e todo o Vale do Ribeira, incluindo Cajati, Jacupiranga, Miracatu, Juquiá, Ilha Comprida, Iguape, Pariquera-Açu, Cananéia e Sete Barras, com atendimento 24 horas, orçamento grátis e sem taxa de deslocamento. Chame no WhatsApp ou ligue e agende a avaliação antes que vire emergência.
+Se você percebeu os sinais de fossa cheia — ou simplesmente não lembra quando foi a última limpeza —, a Desentupidora Remax atende Registro e todo o Vale do Ribeira, incluindo [Cajati](/desentupidora-cajati/), Jacupiranga, Miracatu, Juquiá, Ilha Comprida, Iguape, [Pariquera-Açu](/desentupidora-pariquera-acu/), Cananéia e Sete Barras, com atendimento 24 horas, orçamento grátis e sem taxa de deslocamento. Chame no WhatsApp ou ligue e agende a avaliação antes que vire emergência.

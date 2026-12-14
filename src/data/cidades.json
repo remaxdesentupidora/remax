@@ -10,7 +10,76 @@
 		"nome": "Cajati",
 		"uf": "SP",
 		"sede": false,
-		"pagina": false
+		"pagina": true,
+		"bairros": [
+			"Centro",
+			"Centro II",
+			"Vila Vitória",
+			"Vila Tatu",
+			"Vila Antunes",
+			"Vila Andréia",
+			"Vila Adriana",
+			"Vila Costão",
+			"Vila Industrial",
+			"Jardim Ana Maria",
+			"Jardim Maria Vicente",
+			"Jardim Santa Rita",
+			"Jardim São José",
+			"Jardim Muniz",
+			"Jardim Hold",
+			"Jardim Novo Cajati",
+			"Jardim Cardoso de Freitas",
+			"Jardim Granipavi",
+			"Inhuguvira",
+			"Bico do Pato",
+			"Barra do Azeite",
+			"Guaraú",
+			"Capelinha",
+			"Jacupiranguinha",
+			"Areia Preta",
+			"Barro Branco"
+		],
+		"tempoChegada": "cerca de 50 minutos",
+		"metaDescription": "Desentupidora 24h em Cajati SP pela BR-116: limpa-fossa, vaso, pia, ralo, esgoto e caixa de gordura. Orçamento grátis e sem taxa de deslocamento.",
+		"introLocal": [
+			"Cajati fica a cerca de 42 km da nossa sede em Registro, pela BR-116, com acesso à cidade pela saída 487. É a maior cidade da nossa área de atendimento depois de Registro, cortada pela rodovia e com bairros residenciais, comércio forte e uma zona rural extensa — cada um desses perfis pede um tipo de serviço diferente.",
+			"A economia de Cajati gira em torno da mineração e dos fertilizantes e da produção de banana, com muito comércio de apoio e de passagem na BR-116: postos, restaurantes e hotéis que recebem quem viaja e quem trabalha na região. Nesses lugares, caixa de gordura cheia e esgoto com refluxo significam cozinha parada. Já nos bairros mais afastados e nas localidades rurais, como Barra do Azeite e Guaraú, parte dos imóveis usa fossa séptica e depende do limpa-fossa para não ter refluxo dentro de casa."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "Comércio de passagem na BR-116",
+				"texto": "Postos, restaurantes e hotéis ao longo da BR-116 em Cajati produzem gordura de cozinha em volume. Sem limpeza periódica, a caixa de gordura satura, a pia volta e o mau cheiro aparece justamente onde o cliente está."
+			},
+			{
+				"titulo": "Fossa na zona rural e na periferia",
+				"texto": "Cerca de 27% dos domicílios de Cajati estão fora da coleta de esgoto. Em localidades como Barra do Azeite, Guaraú e Capelinha, o limpa-fossa programado evita o transbordamento e o refluxo pelos ralos."
+			},
+			{
+				"titulo": "Bairros residenciais e comércio local",
+				"texto": "Da Vila Industrial aos jardins Ana Maria, Santa Rita e São José, os chamados mais comuns são vaso e pia entupidos, ralo de banheiro e lavanderia com escoamento lento e esgoto com refluxo em comércios do centro."
+			}
+		],
+		"problemasComuns": [
+			"Limpa-fossa em imóveis da zona rural e de bairros periféricos",
+			"Caixa de gordura em restaurantes, postos e hotéis da BR-116",
+			"Esgoto com refluxo em comércios do centro",
+			"Vaso sanitário e pia entupidos em residências",
+			"Ralo de banheiro e lavanderia com escoamento lento"
+		],
+		"faqLocal": [
+			{
+				"pergunta": "Atendem a zona rural de Cajati, como Barra do Azeite e Guaraú?",
+				"resposta": "Sim. Atendemos as localidades rurais de Cajati, como Barra do Azeite, Guaraú, Capelinha e Jacupiranguinha. Ao chamar no WhatsApp, informe a localidade e um ponto de referência para a equipe se localizar rápido."
+			},
+			{
+				"pergunta": "Vocês fazem limpa-fossa em Cajati?",
+				"resposta": "Sim. Fazemos a limpeza de fossa séptica em residências, comércios e imóveis rurais de Cajati, com orçamento grátis antes do serviço."
+			},
+			{
+				"pergunta": "Atendem empresas e comércios na BR-116 em Cajati?",
+				"resposta": "Sim. Atendemos postos, restaurantes, hotéis e comércios de Cajati, inclusive limpeza de caixa de gordura e desentupimento de esgoto, com atendimento 24 horas."
+			}
+		]
 	},
 	{
 		"id": "jacupiranga",
@@ -86,7 +155,65 @@
 		"nome": "Pariquera-Açu",
 		"uf": "SP",
 		"sede": false,
-		"pagina": false
+		"pagina": true,
+		"bairros": [
+			"Centro",
+			"Vila Maria",
+			"Vila São João",
+			"Vila Clementina",
+			"Bairro Alto",
+			"Jardim São Carlos",
+			"Cremona",
+			"Lombadinha",
+			"Laranjeirinha",
+			"Boa Vista",
+			"Barra",
+			"Braço Magro",
+			"Angatuba",
+			"Senador Dantas",
+			"Conchal I e II"
+		],
+		"tempoChegada": "cerca de 40 minutos",
+		"metaDescription": "Desentupidora 24h em Pariquera-Açu SP, a cerca de 30 km de Registro. Limpa-fossa, vaso, pia, ralo e esgoto. Orçamento grátis, sem taxa de deslocamento.",
+		"introLocal": [
+			"Pariquera-Açu fica a cerca de 30 km da nossa sede em Registro, pelo caminho da BR-116 com acesso pela BR-478 — a rodovia não passa pelo centro, e é esse acesso que a equipe usa para chegar aos bairros da cidade. É uma das cidades mais próximas que atendemos, o que ajuda quando o entupimento não pode esperar.",
+			"A cidade é um polo de saúde do Vale do Ribeira: o Hospital Regional e o AME atraem gente de toda a região, e em volta deles funcionam restaurantes, lanchonetes, pousadas e clínicas que não podem parar por causa de uma caixa de gordura cheia ou de um esgoto com refluxo. Ao mesmo tempo, parte dos imóveis — principalmente nos bairros mais afastados e na zona rural, como o Conchal, conhecido pelas plantas ornamentais — usa fossa séptica e precisa de limpa-fossa programado, antes de virar emergência."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "Fossa séptica nos bairros afastados",
+				"texto": "A coleta de esgoto alcança cerca de 65% dos domicílios de Pariquera-Açu, e aproximadamente 28% usam fossa. Em bairros como Conchal, Angatuba e Senador Dantas, o limpa-fossa periódico evita refluxo no vaso e nos ralos e o mau cheiro no quintal."
+			},
+			{
+				"titulo": "Comércio em volta do hospital",
+				"texto": "Restaurantes, lanchonetes e pousadas que atendem quem vem ao Hospital Regional e ao AME geram muita gordura de cozinha. Caixa de gordura sem limpeza satura, volta para a pia e pode travar o esgoto do imóvel inteiro em pleno horário de movimento."
+			},
+			{
+				"titulo": "Refluxo em chuva forte",
+				"texto": "Pariquera-Açu já registrou alagamentos em episódios de chuva intensa. Quando a rede está saturada, ralos e caixas de inspeção podem dar refluxo; manter caixa de gordura e tubulação limpas reduz o risco de a água suja voltar para dentro de casa."
+			}
+		],
+		"problemasComuns": [
+			"Fossa cheia em imóveis do Conchal e da zona rural",
+			"Caixa de gordura saturada em restaurantes e lanchonetes",
+			"Refluxo em ralos em dias de chuva forte",
+			"Vaso sanitário e pia entupidos em residências e comércios",
+			"Esgoto com escoamento lento no Centro e nos bairros"
+		],
+		"faqLocal": [
+			{
+				"pergunta": "Vocês atendem o Conchal e a zona rural de Pariquera-Açu?",
+				"resposta": "Sim. Atendemos o Conchal I e II e os bairros mais afastados de Pariquera-Açu, como Angatuba e Senador Dantas. Ao chamar no WhatsApp, informe o bairro e um ponto de referência para a equipe se localizar rápido."
+			},
+			{
+				"pergunta": "Fazem limpa-fossa em Pariquera-Açu?",
+				"resposta": "Sim. Fazemos a limpeza de fossa séptica em residências, comércios e imóveis rurais de Pariquera-Açu, com orçamento grátis antes do serviço."
+			},
+			{
+				"pergunta": "Atendem restaurantes e comércios perto do hospital?",
+				"resposta": "Sim. Atendemos restaurantes, lanchonetes, pousadas e clínicas de Pariquera-Açu, inclusive limpeza de caixa de gordura e desentupimento de esgoto. Pelo WhatsApp dá para combinar o melhor horário para não atrapalhar o movimento."
+			}
+		]
 	},
 	{
 		"id": "cananeia",
