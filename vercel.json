@@ -29,6 +29,16 @@
 	],
 	"redirects": [
 		{
+			"source": "/desentupidora-em-cananeia{/}?",
+			"destination": "/desentupidora-cananeia/",
+			"statusCode": 301
+		},
+		{
+			"source": "/desentupidora-em-ilha-comprida{/}?",
+			"destination": "/desentupidora-ilha-comprida/",
+			"statusCode": 301
+		},
+		{
 			"source": "/4125-2{/}?",
 			"destination": "/",
 			"statusCode": 301

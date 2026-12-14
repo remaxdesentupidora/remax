@@ -141,7 +141,47 @@
 			"Zona Rural"
 		],
 		"pagina": true,
-		"tempoChegada": "cerca de 1 hora"
+		"tempoChegada": "cerca de 1 hora",
+		"metaDescription": "Desentupidora 24h em Ilha Comprida SP: desentupimento de esgoto, pia, vaso e ralo, limpa fossa e hidrojateamento. Atendimento 24 horas.",
+		"introLocal": [
+			"A Remax atende Ilha Comprida 24 horas com desentupimento de esgoto, pia, vaso sanitário e ralo, limpa fossa, limpeza de caixa de gordura e hidrojateamento. Atendemos todos os balneários e bairros da cidade-ilha, do Boqueirão ao extremo sul, com técnicos que conhecem as particularidades das casas de veraneio e dos imóveis próximos à praia.",
+			"Por ser uma cidade-ilha, com muitas casas de temporada e imóveis que ficam fechados parte do ano, os problemas de entupimento costumam aparecer justamente nos períodos de maior uso. A equipe da Remax trabalha todos os dias, inclusive fins de semana e feriados, e chega em cerca de 1 hora a partir de Registro."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "Uma cidade-ilha de praias extensas",
+				"texto": "Ilha Comprida é um município formado por uma estreita faixa de terra entre o mar e o Mar Pequeno, com praias extensas e dezenas de balneários ao longo da costa. Grande parte dos imóveis é de veraneio, e a cidade recebe muitos visitantes nos fins de semana, nas férias e nos feriados, quando a rede de esgoto e as fossas são mais exigidas."
+			},
+			{
+				"titulo": "Casas de veraneio e imóveis fechados parte do ano",
+				"texto": "Muitos imóveis de Ilha Comprida passam semanas ou meses fechados. Nesse período, a água parada nas tubulações, a falta de uso e o acúmulo de resíduos favorecem entupimentos em pias, vasos sanitários e ralos, além do enchimento de fossas e caixas de gordura. O problema costuma ser descoberto na chegada, quando a casa volta a ser usada."
+			},
+			{
+				"titulo": "Maresia, areia e umidade",
+				"texto": "A proximidade do mar traz maresia, umidade constante e areia, que entram nas tubulações e nos ralos das áreas externas e dos banheiros. Com o tempo, esses resíduos se acumulam e reduzem a vazão do esgoto. O hidrojateamento é o serviço mais indicado para limpar as tubulações sem quebrar pisos e paredes."
+			}
+		],
+		"problemasComuns": [
+			"Entupimento de esgoto em casas de veraneio após longos períodos fechadas",
+			"Ralos entupidos com areia da praia e resíduos trazidos pelos banhistas",
+			"Fossas cheias em imóveis sem ligação com rede pública de esgoto",
+			"Caixas de gordura saturadas em restaurantes, pousadas e casas de temporada",
+			"Vasos sanitários entupidos em imóveis alugados para a temporada"
+		],
+		"faqLocal": [
+			{
+				"pergunta": "Vocês fazem limpa fossa em Ilha Comprida?",
+				"resposta": "Sim. Fazemos limpa fossa por sucção em casas de veraneio, pousadas e comércios de Ilha Comprida, com caminhão adequado ao acesso do imóvel e descarte adequado dos resíduos."
+			},
+			{
+				"pergunta": "A Remax atende casas de veraneio e imóveis alugados para a temporada?",
+				"resposta": "Sim. Atendemos casas de veraneio, imóveis alugados, pousadas e comércios, com hora marcada ou em caráter de emergência, 24 horas por dia."
+			},
+			{
+				"pergunta": "O hidrojateamento resolve entupimento de esgoto em Ilha Comprida?",
+				"resposta": "Sim. O hidrojateamento usa apenas água sob alta pressão para desobstruir e limpar as tubulações, sem produtos químicos e sem quebrar pisos ou paredes."
+			}
+		]
 	},
 	{
 		"id": "iguape",
@@ -235,7 +275,47 @@
 			"Vila Cabana"
 		],
 		"pagina": true,
-		"tempoChegada": "cerca de 1 hora"
+		"tempoChegada": "cerca de 1 hora",
+		"metaDescription": "Desentupidora 24h em Cananéia SP: desentupimento de esgoto, pia, vaso e ralo, limpa fossa e hidrojateamento. Atendimento 24 horas.",
+		"introLocal": [
+			"A Remax atende Cananéia 24 horas com desentupimento de esgoto, pia, vaso sanitário e ralo, limpa fossa, limpeza de caixa de gordura e hidrojateamento. Atendemos o Centro, o Rocio, o Porto Cubatão e todos os bairros da cidade, com técnicos que conhecem as casas históricas e os imóveis do litoral sul.",
+			"Cananéia é uma das cidades mais antigas do Brasil e fica a cerca de 1 hora de Registro, com acesso pela rodovia que liga o Vale do Ribeira ao litoral. A equipe da Remax trabalha todos os dias, inclusive fins de semana e feriados, para atender moradores, pousadas, restaurantes e comércios da cidade histórica."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "A cidade mais antiga do litoral paulista",
+				"texto": "Cananéia é uma das cidades mais antigas do Brasil, com centro histórico preservado, casarões antigos e a Igreja de São João Batista. Muitos imóveis do Centro e do Rocio são antigos, com tubulações e fossas que exigem cuidado especial na hora do desentupimento, sem danificar a estrutura original."
+			},
+			{
+				"titulo": "Porto Cubatão e acesso à Ilha do Cardoso",
+				"texto": "O Porto Cubatão é o principal acesso a Cananéia para quem vem de Registro e do Vale do Ribeira, e de lá partem as embarcações para a Ilha do Cardoso e para as comunidades do entorno. A cidade recebe pescadores, turistas e visitantes o ano todo, o que mantém pousadas, restaurantes e comércios em funcionamento constante."
+			},
+			{
+				"titulo": "Chuvas fortes e imóveis próximos ao mar e aos rios",
+				"texto": "Cananéia tem chuvas frequentes e muitos imóveis próximos ao mar, aos rios e aos manguezais. Em períodos de chuva forte, o esgoto e as fossas são mais exigidos, e entupimentos aparecem com mais frequência em casas, pousadas e comércios. O hidrojateamento limpa as tubulações sem quebrar pisos e paredes."
+			}
+		],
+		"problemasComuns": [
+			"Entupimento de esgoto em imóveis antigos do Centro e do Rocio",
+			"Fossas cheias em casas e pousadas sem ligação com rede pública de esgoto",
+			"Ralos entupidos em períodos de chuva forte",
+			"Caixas de gordura saturadas em restaurantes e pousadas do Centro Histórico",
+			"Vasos sanitários entupidos em imóveis de temporada e casas de veraneio"
+		],
+		"faqLocal": [
+			{
+				"pergunta": "Vocês fazem limpa fossa em Cananéia?",
+				"resposta": "Sim. Fazemos limpa fossa por sucção em casas, pousadas e comércios de Cananéia, com caminhão adequado ao acesso do imóvel e descarte adequado dos resíduos."
+			},
+			{
+				"pergunta": "A Remax atende os imóveis antigos do Centro Histórico de Cananéia?",
+				"resposta": "Sim. O desentupimento é feito com equipamentos adequados para tubulações antigas, sem quebrar pisos ou paredes e sem danificar a estrutura do imóvel."
+			},
+			{
+				"pergunta": "O hidrojateamento resolve entupimento de esgoto em Cananéia?",
+				"resposta": "Sim. O hidrojateamento usa apenas água sob alta pressão para desobstruir e limpar as tubulações, sem produtos químicos e sem quebrar pisos ou paredes."
+			}
+		]
 	},
 	{
 		"id": "sete-barras",
