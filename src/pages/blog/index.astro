@@ -1,0 +1,137 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import CtaButtons from '../../components/CtaButtons.astro';
+import { site, empresaId } from '../../config/site';
+
+const posts = (await getCollection('blog')).sort(
+	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+
+const siteUrl = site.url.replace(/\/$/, '');
+const pageUrl = `${siteUrl}/blog/`;
+
+const formatarData = (data: Date) =>
+	new Intl.DateTimeFormat('pt-BR', {
+		day: 'numeric',
+		month: 'long',
+		year: 'numeric',
+		timeZone: 'UTC',
+	}).format(data);
+
+const blogJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'Blog',
+	name: `Blog da ${site.nome}`,
+	description:
+		'Guias práticos de desentupimento e manutenção: pia, fossa séptica, caixa de gordura, ralo e esgoto.',
+	url: pageUrl,
+	inLanguage: 'pt-BR',
+	publisher: { '@id': empresaId },
+	blogPost: posts.map((post) => ({
+		'@type': 'Article',
+		headline: post.data.title,
+		url: `${siteUrl}/blog/${post.id}/`,
+		datePublished: post.data.pubDate.toISOString(),
+	})),
+};
+
+const breadcrumbJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'BreadcrumbList',
+	itemListElement: [
+		{
+			'@type': 'ListItem',
+			position: 1,
+			name: 'Início',
+			item: `${siteUrl}/`,
+		},
+		{
+			'@type': 'ListItem',
+			position: 2,
+			name: 'Blog',
+			item: pageUrl,
+		},
+	],
+};
+---
+
+<BaseLayout
+	title="Blog e guias de desentupimento"
+	description="Guias práticos da Desentupidora Remax: como desentupir a pia, quando limpar a fossa séptica e como cuidar da caixa de gordura sem entupir a cozinha."
+	jsonLdExtra={[blogJsonLd, breadcrumbJsonLd]}
+>
+	<section class="section-space" aria-labelledby="blog-h1">
+		<div class="container-site">
+			<Breadcrumb
+				items={[{ label: 'Início', href: '/' }, { label: 'Blog' }]}
+			/>
+			<h1 id="blog-h1" class="mt-4 text-slate-900">
+				Blog: guias práticos de desentupimento
+			</h1>
+			<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
+				Dicas diretas de quem atende emergência de desentupimento em Registro e no Vale do
+				Ribeira: o que dá para resolver em casa com segurança, o que piora o problema e
+				quando vale chamar um profissional antes que o entupimento vire refluxo.
+			</p>
+
+			<div class="mt-[var(--spacing-block)] grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+				{
+					posts.map((post) => (
+						<article class="flex h-full flex-col overflow-hidden border-t-4 border-primary bg-slate-50 shadow-[var(--shadow-soft)]">
+							<a href={`/blog/${post.id}/`} class="block no-underline" tabindex="-1" aria-hidden="true">
+								<Image
+									src={post.data.imagem}
+									alt=""
+									width={640}
+									height={360}
+									format="webp"
+									quality="mid"
+									loading="lazy"
+									decoding="async"
+									class="aspect-video h-auto w-full object-cover"
+								/>
+							</a>
+							<div class="flex flex-1 flex-col p-5">
+								<p class="text-sm font-bold text-slate-500">
+									<time datetime={post.data.pubDate.toISOString()}>
+										{formatarData(post.data.pubDate)}
+									</time>
+								</p>
+								<h2 class="mt-2 text-xl text-slate-900">
+									<a
+										href={`/blog/${post.id}/`}
+										class="text-inherit no-underline hover:text-primary"
+									>
+										{post.data.title}
+									</a>
+								</h2>
+								<p class="mt-3 flex-1 text-slate-700">{post.data.description}</p>
+								<a
+									href={`/blog/${post.id}/`}
+									class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-primary no-underline hover:text-primary-700"
+								>
+									Ler o guia
+									<span aria-hidden="true">→</span>
+								</a>
+							</div>
+						</article>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="section-space bg-slate-50" aria-labelledby="cta-blog">
+		<div class="container-site max-w-3xl text-center">
+			<h2 id="cta-blog" class="text-slate-900">O problema não pode esperar?</h2>
+			<p class="mt-[var(--spacing-stack)] text-slate-700">
+				Fale com a Desentupidora Remax. Atendimento 24 horas em Registro e região do Vale do
+				Ribeira, com orçamento grátis e sem taxa de deslocamento.
+			</p>
+			<CtaButtons class="mt-6 justify-center" origem="cta-final-blog" />
+		</div>
+	</section>
+</BaseLayout>

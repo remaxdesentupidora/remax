@@ -1,0 +1,274 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { getCollection, getEntry, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import ServiceCard from '../../components/ServiceCard.astro';
+import CtaButtons from '../../components/CtaButtons.astro';
+import { site, empresaId, whatsappServico } from '../../config/site';
+
+export async function getStaticPaths() {
+	const posts = await getCollection('blog');
+	return posts.map((post) => ({
+		params: { slug: post.id },
+		props: { post },
+	}));
+}
+
+const { post } = Astro.props;
+await render(post);
+
+const html = post.rendered?.html ?? '';
+
+function splitAfterNthH2(source: string, n: number): [string, string] {
+	let from = 0;
+	let count = 0;
+	let cut = -1;
+	while (count < n) {
+		const found = source.indexOf('</h2>', from);
+		if (found === -1) return [source, ''];
+		count += 1;
+		cut = found + 5;
+		from = cut;
+	}
+	return [source.slice(0, cut), source.slice(cut)];
+}
+
+const [htmlAntesCta, htmlDepoisCta] = splitAfterNthH2(html, 2);
+
+const servico = await getEntry(post.data.servicoRelacionado);
+const outrosGuias = (await getCollection('blog'))
+	.filter((item) => item.id !== post.id)
+	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const faqs = post.data.faq ?? [];
+const siteUrl = site.url.replace(/\/$/, '');
+const pageUrl = `${siteUrl}/blog/${post.id}/`;
+const dataPublicacao = post.data.pubDate;
+const dataAtualizacao = post.data.updatedDate ?? dataPublicacao;
+
+const formatarData = (data: Date) =>
+	new Intl.DateTimeFormat('pt-BR', {
+		day: 'numeric',
+		month: 'long',
+		year: 'numeric',
+		timeZone: 'UTC',
+	}).format(data);
+
+// og:image própria do guia (1200x630), gerada no build a partir da foto,
+// igual às páginas de serviço.
+const ogImagem = await getImage({
+	src: post.data.imagem,
+	width: 1200,
+	height: 630,
+	format: 'jpg',
+	quality: 80,
+	position: 'top',
+});
+const ogImagemUrl = new URL(ogImagem.src, siteUrl).href;
+
+const articleJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'Article',
+	headline: post.data.title,
+	description: post.data.description,
+	image: ogImagemUrl,
+	url: pageUrl,
+	mainEntityOfPage: pageUrl,
+	inLanguage: 'pt-BR',
+	articleSection: 'Guias de desentupimento',
+	datePublished: dataPublicacao.toISOString(),
+	dateModified: dataAtualizacao.toISOString(),
+	// Autoria da empresa (entidade única do BaseLayout), sem pessoa inventada.
+	author: { '@id': empresaId },
+	publisher: { '@id': empresaId },
+	about: servico
+		? {
+				'@type': 'Service',
+				name: servico.data.h1,
+				url: `${siteUrl}/servicos/${servico.id}/`,
+				provider: { '@id': empresaId },
+			}
+		: undefined,
+};
+
+const breadcrumbJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'BreadcrumbList',
+	itemListElement: [
+		{
+			'@type': 'ListItem',
+			position: 1,
+			name: 'Início',
+			item: `${siteUrl}/`,
+		},
+		{
+			'@type': 'ListItem',
+			position: 2,
+			name: 'Blog',
+			item: `${siteUrl}/blog/`,
+		},
+		{
+			'@type': 'ListItem',
+			position: 3,
+			name: post.data.seoTitle,
+			item: pageUrl,
+		},
+	],
+};
+
+const faqJsonLd =
+	faqs.length > 0
+		? {
+				'@context': 'https://schema.org',
+				'@type': 'FAQPage',
+				mainEntity: faqs.map((item) => ({
+					'@type': 'Question',
+					name: item.pergunta,
+					acceptedAnswer: {
+						'@type': 'Answer',
+						text: item.resposta,
+					},
+				})),
+			}
+		: null;
+
+const jsonLdExtra = [articleJsonLd, breadcrumbJsonLd, ...(faqJsonLd ? [faqJsonLd] : [])];
+---
+
+<BaseLayout
+	title={post.data.seoTitle}
+	description={post.data.description}
+	ogImage={ogImagem.src}
+	ogType="article"
+	jsonLdExtra={jsonLdExtra}
+>
+	<article class="section-space">
+		<div class="container-site">
+			<Breadcrumb
+				items={[
+					{ label: 'Início', href: '/' },
+					{ label: 'Blog', href: '/blog/' },
+					{ label: post.data.seoTitle },
+				]}
+			/>
+
+			<h1 class="mt-4 max-w-[70ch] text-slate-900">{post.data.title}</h1>
+			<p class="mt-3 text-sm font-bold text-slate-500">
+				Por {site.nome} ·
+				<time datetime={dataPublicacao.toISOString()}>
+					{formatarData(dataPublicacao)}
+				</time>
+				{
+					post.data.updatedDate && (
+						<>
+							{' '}
+							· atualizado em
+							<time datetime={dataAtualizacao.toISOString()}>
+								{formatarData(dataAtualizacao)}
+							</time>
+						</>
+					)
+				}
+			</p>
+
+			<div class="mt-[var(--spacing-block)] max-w-3xl">
+				<Image
+					src={post.data.imagem}
+					alt={post.data.imagemAlt}
+					width={post.data.imagem.width}
+					height={post.data.imagem.height}
+					format="webp"
+					quality="mid"
+					loading="lazy"
+					decoding="async"
+					sizes="(max-width: 768px) 100vw, 48rem"
+					class="h-auto w-full object-cover"
+				/>
+			</div>
+
+			<div class="prose-servico mt-[var(--spacing-block)]" set:html={htmlAntesCta} />
+
+			{
+				htmlDepoisCta && servico && (
+					<div class="my-[var(--spacing-block)] max-w-[70ch] rounded-md bg-slate-50 p-5">
+						<p class="font-bold text-slate-900">Não resolveu ou o problema voltou?</p>
+						<p class="mt-2 text-slate-700">
+							Conte com a Remax em Registro e no Vale do Ribeira: atendimento 24 horas,
+							orçamento grátis e sem taxa de deslocamento.
+						</p>
+						<CtaButtons
+							class="mt-4"
+							origem="cta-blog"
+							servico={servico.id}
+							whatsappUrl={whatsappServico(servico.data.h1)}
+						/>
+					</div>
+				)
+			}
+
+			{htmlDepoisCta ? <div class="prose-servico" set:html={htmlDepoisCta} /> : null}
+
+			<div class="mt-[var(--spacing-block)] max-w-[70ch] border-t border-slate-200 pt-[var(--spacing-block)]">
+				<p class="font-bold text-slate-900">Fale com a Desentupidora Remax</p>
+				<p class="mt-2 text-slate-700">
+					Atendimento 24 horas em Registro e região do Vale do Ribeira.
+				</p>
+				<CtaButtons
+					class="mt-4"
+					origem="cta-final-blog-post"
+					servico={servico?.id}
+					whatsappUrl={servico ? whatsappServico(servico.data.h1) : undefined}
+				/>
+			</div>
+		</div>
+	</article>
+
+	{
+		faqs.length > 0 && (
+			<section class="section-space bg-slate-50" aria-labelledby="faq-guia">
+				<div class="container-site max-w-3xl">
+					<h2 id="faq-guia" class="text-slate-900">
+						Perguntas frequentes
+					</h2>
+					<div class="mt-[var(--spacing-block)]">
+						{faqs.map((item) => (
+							<details class="faq-item">
+								<summary>{item.pergunta}</summary>
+								<p class="faq-answer">{item.resposta}</p>
+							</details>
+						))}
+					</div>
+				</div>
+			</section>
+		)
+	}
+
+	{
+		(servico || outrosGuias.length > 0) && (
+			<section class="section-space" aria-labelledby="continue-lendo">
+				<div class="container-site">
+					<h2 id="continue-lendo" class="text-slate-900">
+						Continue lendo
+					</h2>
+					<div class="mt-[var(--spacing-block)] grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+						{servico && (
+							<ServiceCard
+								title={servico.data.h1}
+								resumo={servico.data.resumo}
+								href={`/servicos/${servico.id}/`}
+							/>
+						)}
+						{outrosGuias.map((item) => (
+							<ServiceCard
+								title={item.data.title}
+								resumo={item.data.description}
+								href={`/blog/${item.id}/`}
+							/>
+						))}
+					</div>
+				</div>
+			</section>
+		)
+	}
+</BaseLayout>

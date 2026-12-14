@@ -34,11 +34,6 @@
 			"statusCode": 301
 		},
 		{
-			"source": "/blog{/}?",
-			"destination": "/",
-			"statusCode": 301
-		},
-		{
 			"source": "/desentupidora-na-zona-leste{/}?",
 			"destination": "/area-de-atendimento/",
 			"statusCode": 301
