@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
-import { site } from '../config/site';
+import { site, empresaId } from '../config/site';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppFloat from '../components/WhatsAppFloat.astro';
@@ -64,30 +64,54 @@ const fullTitle =
 const defaultAreaServed = cidades.map((cidade) => ({
 	'@type': 'City',
 	name: cidade.data.nome,
+	containedInPlace: { '@type': 'State', name: 'São Paulo' },
 }));
 
 const jsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'Plumber',
+	'@id': empresaId,
 	name: site.nome,
+	description:
+		'Desentupimento 24 horas em Registro e no Vale do Ribeira: vaso sanitário, pia e esgoto, com orçamento grátis e sem taxa de deslocamento.',
 	url: site.url,
 	telephone: site.telefoneE164,
 	image: absoluteOgImage,
-	areaServed: areaServed ?? defaultAreaServed,
-	openingHoursSpecification: {
-		'@type': 'OpeningHoursSpecification',
-		dayOfWeek: [
-			'Monday',
-			'Tuesday',
-			'Wednesday',
-			'Thursday',
-			'Friday',
-			'Saturday',
-			'Sunday',
-		],
-		opens: '00:00',
-		closes: '23:59',
+	logo: `${siteUrl}/apple-touch-icon.png`,
+	// Só cidade/UF/país: rua, número e CEP ainda não confirmados — não inventar.
+	address: {
+		'@type': 'PostalAddress',
+		addressLocality: site.cidadeSede,
+		addressRegion: site.ufSede,
+		addressCountry: 'BR',
 	},
+	areaServed: areaServed ?? defaultAreaServed,
+	openingHours: 'Mo-Su 00:00-23:59',
+	openingHoursSpecification: [
+		{
+			'@type': 'OpeningHoursSpecification',
+			dayOfWeek: [
+				'Monday',
+				'Tuesday',
+				'Wednesday',
+				'Thursday',
+				'Friday',
+				'Saturday',
+				'Sunday',
+			],
+			opens: '00:00',
+			closes: '23:59',
+		},
+	],
+	contactPoint: {
+		'@type': 'ContactPoint',
+		telephone: site.telefoneE164,
+		contactType: 'customer service',
+		areaServed: 'BR-SP',
+		availableLanguage: 'pt-BR',
+	},
+	// sameAs só entra com perfis oficiais verificados (ver src/config/site.ts).
+	...(site.sameAs.length > 0 ? { sameAs: site.sameAs } : {}),
 };
 
 ---
