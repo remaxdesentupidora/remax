@@ -1,4 +1,4 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection, reference, z } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 
 const servicos = defineCollection({
@@ -51,4 +51,28 @@ const faq = defineCollection({
 	}),
 });
 
-export const collections = { servicos, cidades, faq };
+const blog = defineCollection({
+	loader: glob({ pattern: '*.md', base: './src/content/blog' }),
+	schema: ({ image }) =>
+		z.object({
+			title: z.string(),
+			// 38 + sufixo " | Desentupidora Remax" (22) = title final de até 60.
+			seoTitle: z.string().max(38),
+			description: z.string().min(140).max(155),
+			pubDate: z.coerce.date(),
+			updatedDate: z.coerce.date().optional(),
+			imagem: image(),
+			imagemAlt: z.string(),
+			servicoRelacionado: reference('servicos'),
+			faq: z
+				.array(
+					z.object({
+						pergunta: z.string(),
+						resposta: z.string(),
+					}),
+				)
+				.optional(),
+		}),
+});
+
+export const collections = { servicos, cidades, faq, blog };
