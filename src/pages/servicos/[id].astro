@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
@@ -104,11 +104,18 @@ const faqJsonLd =
 const jsonLdExtra = [serviceJsonLd, breadcrumbJsonLd, ...(faqJsonLd ? [faqJsonLd] : [])];
 
 const imagem = servico.data.imagem;
+
+// og:image própria do serviço (1200x630), gerada no build a partir da
+// foto do serviço — compartilhamento no WhatsApp mostra a foto, não o logo.
+const ogImagem = imagem
+	? await getImage({ src: imagem, width: 1200, height: 630, format: 'jpg', quality: 80, position: 'top' })
+	: undefined;
 ---
 
 <BaseLayout
 	title={servico.data.seoTitle}
 	description={servico.data.description}
+	ogImage={ogImagem?.src}
 	jsonLdExtra={jsonLdExtra}
 >
 	<article class="section-space">
@@ -129,7 +136,7 @@ const imagem = servico.data.imagem;
 					<div class="mt-[var(--spacing-block)] max-w-3xl">
 						<Image
 							src={imagem}
-							alt={servico.data.h1}
+							alt={servico.data.imagemAlt ?? servico.data.h1}
 							width={imagem.width}
 							height={imagem.height}
 							format="webp"
