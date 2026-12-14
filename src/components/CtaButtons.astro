@@ -8,6 +8,12 @@ interface Props {
 	showPhone?: boolean;
 	/** Botão de telefone claro sobre fundo primary */
 	onPrimary?: boolean;
+	/** Origem do CTA para o evento de conversão (ex.: 'hero-home') */
+	origem?: string;
+	/** Cidade de contexto para o evento de conversão */
+	cidade?: string;
+	/** Serviço de contexto para o evento de conversão */
+	servico?: string;
 }
 
 const {
@@ -16,6 +22,9 @@ const {
 	phoneLabel = `Ligar ${site.telefone}`,
 	showPhone = true,
 	onPrimary = false,
+	origem = 'cta-buttons',
+	cidade,
+	servico,
 } = Astro.props;
 ---
 
@@ -25,6 +34,9 @@ const {
 		target="_blank"
 		rel="noopener noreferrer"
 		class="btn btn-whatsapp"
+		data-cta-origem={origem}
+		data-cidade={cidade}
+		data-servico={servico}
 		aria-label="Chamar a Desentupidora Remax no WhatsApp"
 	>
 		<svg
@@ -45,6 +57,9 @@ const {
 			<a
 				href={`tel:${site.telefoneE164}`}
 				class:list={['btn', onPrimary ? 'btn-on-primary' : 'btn-primary']}
+				data-cta-origem={origem}
+				data-cidade={cidade}
+				data-servico={servico}
 				aria-label={`Ligar para ${site.telefone}`}
 			>
 				{phoneLabel}

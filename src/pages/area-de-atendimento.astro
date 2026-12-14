@@ -82,7 +82,7 @@ const passos = [
 
 <BaseLayout
 	title="Área de Atendimento: Registro e Vale do Ribeira | Remax"
-	description="Desentupidora 24 horas em Registro, Cajati, Jacupiranga, Miracatu, Juquiá, Ilha Comprida, Iguape e Cananéia. Orçamento grátis."
+	description="Desentupidora 24 horas em Registro, Cajati, Jacupiranga, Miracatu, Juquiá, Ilha Comprida, Iguape, Pariquera-Açu, Cananéia e Sete Barras. Orçamento grátis."
 	exactTitle={true}
 	areaServed={areaServed}
 	jsonLdExtra={[breadcrumbJsonLd, faqJsonLd]}
@@ -141,6 +141,8 @@ const passos = [
 								target="_blank"
 								rel="noopener noreferrer"
 								class="btn btn-whatsapp mt-4 w-full sm:w-auto"
+								data-cta-origem="card-cidade-area"
+								data-cidade={cidade.id}
 								aria-label={`Pedir atendimento em ${cidade.data.nome} pelo WhatsApp`}
 							>
 								Pedir atendimento em {cidade.data.nome}
@@ -214,7 +216,7 @@ const passos = [
 			<p class="mt-[var(--spacing-stack)] text-slate-700">
 				Entre em contato mesmo assim: verificamos a disponibilidade para a sua região.
 			</p>
-			<CtaButtons class="mt-6 justify-center" />
+			<CtaButtons class="mt-6 justify-center" origem="cta-final-area" />
 		</div>
 	</section>
 </BaseLayout>

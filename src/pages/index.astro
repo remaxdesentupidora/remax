@@ -7,25 +7,18 @@ import ServiceCard from '../components/ServiceCard.astro';
 import CtaButtons from '../components/CtaButtons.astro';
 import DiferenciaisGrid from '../components/DiferenciaisGrid.astro';
 import { site } from '../config/site';
+import cidadesData from '../data/cidades.json';
 
 import heroImg from '../assets/images/desentupidor-pia.jpg';
 import quemSomosImg from '../assets/images/atendimento-cliente.png';
 import comoFuncionaImg from '../assets/images/chave-encanamento.jpg';
 
-const ordemCidades = [
-	'registro',
-	'cajati',
-	'jacupiranga',
-	'miracatu',
-	'juquia',
-	'ilha-comprida',
-	'iguape',
-	'cananeia',
-] as const;
-
 const cidades = await getCollection('cidades');
+// Ordem de exibição = ordem de src/data/cidades.json (Registro/sede primeiro).
+// Fonte única: não duplicar a lista de cidades aqui.
+const ordemCidades = cidadesData.map((cidade) => cidade.id);
 const cidadesOrdenadas = [...cidades].sort(
-	(a, b) => ordemCidades.indexOf(a.id as (typeof ordemCidades)[number]) - ordemCidades.indexOf(b.id as (typeof ordemCidades)[number]),
+	(a, b) => ordemCidades.indexOf(a.id) - ordemCidades.indexOf(b.id),
 );
 const nomesCidades = cidadesOrdenadas.map((c) => c.data.nome);
 const listaCidades =
@@ -75,6 +68,7 @@ const faqJsonLd = {
 				</p>
 				<CtaButtons
 					class="mt-6"
+					origem="hero-home"
 					whatsappLabel="Chamar no WhatsApp"
 					phoneLabel={`Ligar ${site.telefone}`}
 				/>
@@ -231,7 +225,7 @@ const faqJsonLd = {
 				nossos técnicos saem até chegarem à sua casa, não há nenhum custo adicional —
 				serviço transparente e sem surpresas.
 			</p>
-			<CtaButtons class="mt-6" showPhone={false} whatsappLabel="Chamar no WhatsApp" />
+			<CtaButtons class="mt-6" origem="meio-home" showPhone={false} whatsappLabel="Chamar no WhatsApp" />
 		</div>
 	</section>
 
@@ -306,6 +300,7 @@ const faqJsonLd = {
 			</p>
 			<CtaButtons
 				class="mt-6 justify-center"
+				origem="cta-final-home"
 				whatsappLabel="Chamar no WhatsApp"
 				phoneLabel={`Ligar ${site.telefone}`}
 			/>

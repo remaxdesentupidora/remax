@@ -66,10 +66,16 @@ const breadcrumbJsonLd = {
 
 				<h2>2. Cookies e ferramentas de análise</h2>
 				<p>
-					<strong>No momento, este site não utiliza cookies de rastreamento</strong> nem
-					ferramentas de análise (como Google Analytics ou pixels de redes sociais). Se isso
-					mudar no futuro, esta política será atualizada antes da ativação de qualquer
-					tecnologia de medição.
+					Este site pode utilizar cookies de análise do Google Analytics, carregados pelo
+					Google Tag Manager, para entender como as páginas são usadas (por exemplo, quais
+					páginas geram cliques nos botões de WhatsApp e telefone).
+					<strong>
+						Esses cookies só são ativados depois do seu consentimento
+					</strong>{' '}
+					no aviso exibido ao entrar no site. Se você recusar, nenhuma ferramenta de análise
+					é carregada. Você pode rever a sua escolha a qualquer momento pelo link
+					“Preferências de cookies” no rodapé do site. Não utilizamos cookies de publicidade
+					nem pixels de redes sociais.
 				</p>
 
 				<h2>3. Contato por WhatsApp ou telefone</h2>
@@ -99,8 +105,18 @@ const breadcrumbJsonLd = {
 				<h2>6. Canal para dúvidas</h2>
 				<p>
 					Entre em contato com a {site.nome} pelo telefone{' '}
-					<a href={`tel:${site.telefoneE164}`}>{site.telefone}</a> ou pelo{' '}
-					<a href={site.whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+					<a href={`tel:${site.telefoneE164}`} data-cta-origem="politica-privacidade">
+						{site.telefone}
+					</a>{' '}
+					ou pelo{' '}
+					<a
+						href={site.whatsappUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						data-cta-origem="politica-privacidade"
+					>
+						WhatsApp
+					</a>.
 				</p>
 
 				<h2>7. Alterações</h2>
