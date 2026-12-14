@@ -5,7 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import ServiceCard from '../../components/ServiceCard.astro';
 import CtaButtons from '../../components/CtaButtons.astro';
-import { site, empresaId } from '../../config/site';
+import { site, empresaId, whatsappServico } from '../../config/site';
 
 export async function getStaticPaths() {
 	const servicos = await getCollection('servicos');
@@ -160,7 +160,7 @@ const ogImagem = imagem
 							Fale com a Remax em Registro e região do Vale do Ribeira. Atendimento 24 horas,
 							orçamento grátis e sem taxa de deslocamento.
 						</p>
-						<CtaButtons class="mt-4" origem="cta-servico" servico={servico.id} />
+						<CtaButtons class="mt-4" origem="cta-servico" servico={servico.id} whatsappUrl={whatsappServico(servico.data.h1)} />
 					</div>
 				)
 			}
@@ -176,7 +176,7 @@ const ogImagem = imagem
 				<p class="mt-2 text-slate-700">
 					Atendimento 24 horas em Registro e região do Vale do Ribeira.
 				</p>
-				<CtaButtons class="mt-4" origem="cta-final-servico" servico={servico.id} />
+				<CtaButtons class="mt-4" origem="cta-final-servico" servico={servico.id} whatsappUrl={whatsappServico(servico.data.h1)} />
 			</div>
 		</div>
 	</article>

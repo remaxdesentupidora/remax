@@ -71,4 +71,6 @@ Algumas práticas reduzem a chance de o esgoto voltar a entupir:
 - Em reformas, proteja aberturas da rede para não entrar cimento, areia ou restos de material.
 - Ao perceber lentidão em vários pontos, peça avaliação cedo — esperar o refluxo costuma ampliar o transtorno.
 
+Se a origem do retorno for a [caixa de gordura saturada](/servicos/limpeza-de-caixa-de-gordura/) ou a [fossa séptica cheia](/servicos/limpa-fossa/), tratamos a causa no ponto certo para o problema não voltar pela rede.
+
 Se o esgoto entupiu em Registro ou em outra cidade da região do Vale do Ribeira, acione a Desentupidora Remax. Estamos disponíveis 24 horas para desentupimento e limpeza com hidrojateamento, com atendimento transparente e sem taxa de deslocamento.

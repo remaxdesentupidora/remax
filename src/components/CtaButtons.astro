@@ -14,6 +14,8 @@ interface Props {
 	cidade?: string;
 	/** Serviço de contexto para o evento de conversão */
 	servico?: string;
+	/** URL do WhatsApp com mensagem de contexto (padrão: mensagem geral) */
+	whatsappUrl?: string;
 }
 
 const {
@@ -23,6 +25,7 @@ const {
 	showPhone = true,
 	onPrimary = false,
 	origem = 'cta-buttons',
+	whatsappUrl = site.whatsappUrl,
 	cidade,
 	servico,
 } = Astro.props;
@@ -30,7 +33,7 @@ const {
 
 <div class:list={['flex flex-col gap-3 sm:flex-row sm:flex-wrap', className]}>
 	<a
-		href={site.whatsappUrl}
+		href={whatsappUrl}
 		target="_blank"
 		rel="noopener noreferrer"
 		class="btn btn-whatsapp"
