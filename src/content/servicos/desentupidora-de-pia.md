@@ -71,4 +71,6 @@ Pequenos hábitos protegem a pia no dia a dia:
 - Em lavatórios, retire cabelos do ralo regularmente e use o cesto de lixo para fio dental.
 - Se a água começar a descer mais devagar, não espere encher a cuba: uma avaliação precoce evita o entupimento completo.
 
+Se o mau cheiro e a lentidão vierem da [caixa de gordura](/servicos/limpeza-de-caixa-de-gordura/), ou se o [ralo da cozinha](/servicos/desentupidora-de-ralo/) também estiver retornando água, a limpeza precisa alcançar esses pontos para resolver de vez.
+
 Quando a pia entupir em Registro ou em outra cidade da região do Vale do Ribeira, conte com a Desentupidora Remax. Estamos de plantão 24 horas para limpar os canos com agilidade, cuidado com o ambiente e atendimento sem taxa de deslocamento.
