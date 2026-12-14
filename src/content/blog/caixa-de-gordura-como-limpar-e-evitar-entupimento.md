@@ -72,4 +72,4 @@ Passe papel-toalha em frigideiras e panelas engorduradas antes de lavar e raspe 
 
 Chame a desentupidora se houver refluxo de água suja dentro de casa, se o mau cheiro persistir mesmo após a limpeza, se a caixa estiver danificada ou com a tampa impossível de abrir, ou se o problema voltar poucos dias depois de cada manutenção — nesse caso, pode haver bloqueio na tubulação além da caixa, e só a limpeza da linha resolve de vez.
 
-A Desentupidora Remax atende Registro e todo o Vale do Ribeira — Cajati, Jacupiranga, Miracatu, Juquiá, Ilha Comprida, Iguape, Pariquera-Açu, Cananéia e Sete Barras — com atendimento 24 horas, orçamento grátis e sem taxa de deslocamento. Se a cozinha já está dando sinais, chame no WhatsApp ou ligue antes que o refluxo apareça.
+A Desentupidora Remax atende Registro e todo o Vale do Ribeira — [Cajati](/desentupidora-cajati/), Jacupiranga, Miracatu, Juquiá, Ilha Comprida, Iguape, [Pariquera-Açu](/desentupidora-pariquera-acu/), Cananéia e Sete Barras — com atendimento 24 horas, orçamento grátis e sem taxa de deslocamento. Se a cozinha já está dando sinais, chame no WhatsApp ou ligue antes que o refluxo apareça.

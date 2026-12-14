@@ -25,7 +25,12 @@ const bairros = cidade.data.bairros ?? [];
 const chegada = cidade.data.tempoChegada?.trim() ?? '';
 const problemas = (cidade.data.problemasComuns ?? []).filter((item) => item.trim());
 const foto = cidade.data.foto;
-const mostrarAtendimento = Boolean(chegada || problemas.length || foto);
+const introLocal = (cidade.data.introLocal ?? []).filter((item) => item.trim());
+const contextoLocal = cidade.data.contextoLocal ?? [];
+const mostrarAtendimento = Boolean(chegada || problemas.length || foto || contextoLocal.length);
+const outrasCidades = (await getCollection('cidades')).filter(
+	(c) => c.data.pagina === true && c.id !== cidade.id,
+);
 
 const servicos = (await getCollection('servicos')).sort((a, b) => a.data.ordem - b.data.ordem);
 
@@ -48,6 +53,7 @@ const faqs = [
 				},
 			]
 		: []),
+	...(cidade.data.faqLocal ?? []),
 	...faqBase.map((item) => ({ pergunta: item.data.pergunta, resposta: item.data.resposta })),
 ];
 
@@ -81,8 +87,11 @@ const serviceJsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'Service',
 	name: `Desentupidora em ${nome} SP`,
-	serviceType: 'Desentupimento de vaso sanitário, pia e esgoto',
-	description: `Desentupimento 24 horas em ${nome} SP, com orçamento grátis e sem taxa de deslocamento.`,
+	serviceType:
+		'Desentupimento de vaso sanitário, pia, ralo e esgoto, limpeza de fossa séptica e de caixa de gordura',
+	description:
+		cidade.data.metaDescription ??
+		`Desentupimento 24 horas em ${nome} SP, com orçamento grátis e sem taxa de deslocamento.`,
 	url: pageUrl,
 	provider: { '@id': empresaId },
 	areaServed,
@@ -101,7 +110,8 @@ const faqJsonLd = {
 
 <BaseLayout
 	title={`Desentupidora em ${nome} SP 24h | Desentupidora Remax`}
-	description={`Desentupidora 24 horas em ${nome} SP. Atendemos todos os bairros: vaso sanitário, pia e esgoto. Orçamento grátis e sem taxa de deslocamento.`}
+	description={cidade.data.metaDescription ??
+		`Desentupidora 24 horas em ${nome} SP. Atendemos todos os bairros: vaso, pia, ralo, esgoto, limpa-fossa e caixa de gordura. Orçamento grátis.`}
 	exactTitle={true}
 	areaServed={areaServed}
 	jsonLdExtra={[serviceJsonLd, breadcrumbJsonLd, faqJsonLd]}
@@ -118,16 +128,26 @@ const faqJsonLd = {
 			<h1 id="cidade-h1" class="mt-4 max-w-3xl text-slate-900">
 				Desentupidora em {nome} SP 24 horas
 			</h1>
-			<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
-				A Desentupidora Remax atende todos os bairros de {nome}. Vaso sanitário, pia e esgoto
-				entupidos têm solução: chame a qualquer hora, inclusive fins de semana e feriados.
-			</p>
+			{
+				introLocal.length > 0 ? (
+					introLocal.map((paragrafo) => (
+						<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">{paragrafo}</p>
+					))
+				) : (
+					<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
+						A Desentupidora Remax atende todos os bairros de {nome}. Vaso sanitário, pia, ralo e
+						esgoto entupidos, fossa cheia e caixa de gordura saturada têm solução: chame a qualquer
+						hora, inclusive fins de semana e feriados.
+					</p>
+				)
+			}
 			<CtaButtons
 				class="mt-6"
 				origem="hero-cidade"
 				cidade={cidade.id}
 				whatsappLabel={`Pedir atendimento em ${nome}`}
 				phoneLabel={`Ligar ${site.telefone}`}
+				whatsappUrl={whatsappCidade(nome)}
 			/>
 		</div>
 	</section>
@@ -140,8 +160,25 @@ const faqJsonLd = {
 					{chegada && (
 						<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">Nosso tempo de chegada em {nome} é de {chegada}.</p>
 					)}
+					{
+						contextoLocal.length > 0 && (
+							<div class="mt-[var(--spacing-block)] grid max-w-5xl gap-6 md:grid-cols-3">
+								{contextoLocal.map((bloco) => (
+									<div>
+										<h3 class="font-bold text-slate-900">{bloco.titulo}</h3>
+										<p class="mt-2 text-slate-700">{bloco.texto}</p>
+									</div>
+								))}
+							</div>
+						)
+					}
 					{problemas.length > 0 && (
-						<ul class="mt-[var(--spacing-block)] grid list-none gap-y-2 p-0 sm:grid-cols-2">
+						<h3 class="mt-[var(--spacing-block)] font-bold text-slate-900">
+							Problemas mais comuns em {nome}
+						</h3>
+					)}
+					{problemas.length > 0 && (
+						<ul class="mt-3 grid list-none gap-y-2 p-0 sm:grid-cols-2">
 							{problemas.map((problema) => (
 								<li class="text-slate-800">{problema}</li>
 							))}
@@ -218,7 +255,35 @@ const faqJsonLd = {
 		</div>
 	</section>
 
-	<section class="section-space bg-slate-50" aria-labelledby="faq-cidade-titulo">
+	{
+		outrasCidades.length > 0 && (
+			<section class="section-space bg-slate-50" aria-labelledby="tambem-atendemos-titulo">
+				<div class="container-site">
+					<SectionHeading id="tambem-atendemos-titulo" title="Também atendemos" />
+					<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
+						Além de {nome}, a Desentupidora Remax atende outras cidades do Vale do Ribeira a partir
+						da sede em Registro:
+					</p>
+					<ul class="mt-[var(--spacing-block)] flex list-none flex-wrap gap-2 p-0">
+						{outrasCidades.map((outra) => (
+							<li>
+								<a href={`/desentupidora-${outra.id}/`} class="chip no-underline">
+									Desentupidora em {outra.data.nome}
+								</a>
+							</li>
+						))}
+						<li>
+							<a href="/area-de-atendimento/" class="chip no-underline">
+								Área de atendimento completa
+							</a>
+						</li>
+					</ul>
+				</div>
+			</section>
+		)
+	}
+
+	<section class="section-space" aria-labelledby="faq-cidade-titulo">
 		<div class="container-site max-w-3xl">
 			<SectionHeading id="faq-cidade-titulo" title="Perguntas frequentes" />
 			<div class="mt-[var(--spacing-block)]">
@@ -237,7 +302,12 @@ const faqJsonLd = {
 	<section class="section-space bg-primary-50" aria-labelledby="cta-cidade-titulo">
 		<div class="container-site max-w-3xl text-center">
 			<h2 id="cta-cidade-titulo" class="text-slate-900">Entupiu em {nome}? Fale com a gente agora</h2>
-			<CtaButtons class="mt-6 justify-center" origem="cta-final-cidade" cidade={cidade.id} />
+			<CtaButtons
+				class="mt-6 justify-center"
+				origem="cta-final-cidade"
+				cidade={cidade.id}
+				whatsappUrl={whatsappCidade(nome)}
+			/>
 		</div>
 	</section>
 </BaseLayout>

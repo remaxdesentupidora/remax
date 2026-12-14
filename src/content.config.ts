@@ -38,6 +38,18 @@ const cidades = defineCollection({
 			tempoChegada: z.string().optional(),
 			problemasComuns: z.array(z.string()).optional(),
 			foto: image().optional(),
+			/** Meta description própria (diferencial local); padrão do template se ausente */
+			metaDescription: z.string().max(160).optional(),
+			/** Parágrafos de abertura exclusivos da cidade */
+			introLocal: z.array(z.string()).optional(),
+			/** Blocos de contexto local verificável (título + texto) */
+			contextoLocal: z
+				.array(z.object({ titulo: z.string(), texto: z.string() }))
+				.optional(),
+			/** Perguntas frequentes próprias da cidade */
+			faqLocal: z
+				.array(z.object({ pergunta: z.string(), resposta: z.string() }))
+				.optional(),
 		}),
 });
 

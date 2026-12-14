@@ -37,6 +37,7 @@ function splitAfterNthH2(source: string, n: number): [string, string] {
 const [htmlAntesCta, htmlDepoisCta] = splitAfterNthH2(html, 2);
 
 const cidades = await getCollection('cidades');
+const cidadesComPagina = cidades.filter((cidade) => cidade.data.pagina === true);
 const outrosServicos = (await getCollection('servicos'))
 	.filter((item) => item.id !== servico.id)
 	.sort((a, b) => a.data.ordem - b.data.ordem);
@@ -196,6 +197,36 @@ const ogImagem = imagem
 							</details>
 						))}
 					</div>
+				</div>
+			</section>
+		)
+	}
+
+	{
+		cidadesComPagina.length > 0 && (
+			<section class="section-space bg-slate-50" aria-labelledby="cidades-servico">
+				<div class="container-site">
+					<h2 id="cidades-servico" class="text-slate-900">
+						Atendimento nas cidades da região
+					</h2>
+					<p class="mt-[var(--spacing-stack)] max-w-3xl text-slate-700">
+						Além de Registro, onde fica a sede, atendemos todo o Vale do Ribeira. Veja o atendimento
+						na sua cidade:
+					</p>
+					<ul class="mt-[var(--spacing-block)] flex list-none flex-wrap gap-2 p-0">
+						{cidadesComPagina.map((cidade) => (
+							<li>
+								<a href={`/desentupidora-${cidade.id}/`} class="chip no-underline">
+									Desentupidora em {cidade.data.nome}
+								</a>
+							</li>
+						))}
+						<li>
+							<a href="/area-de-atendimento/" class="chip no-underline">
+								Área de atendimento completa
+							</a>
+						</li>
+					</ul>
 				</div>
 			</section>
 		)
