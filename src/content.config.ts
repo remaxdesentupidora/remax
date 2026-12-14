@@ -12,6 +12,7 @@ const servicos = defineCollection({
 			ordem: z.number(),
 			destaqueHome: z.boolean(),
 			imagem: image().optional(),
+			imagemAlt: z.string().optional(),
 			faq: z
 				.array(
 					z.object({

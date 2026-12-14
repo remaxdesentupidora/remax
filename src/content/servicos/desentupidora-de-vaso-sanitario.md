@@ -6,6 +6,7 @@ resumo: "Atuamos com desentupimento para que você não sofra com congestionamen
 ordem: 1
 destaqueHome: true
 imagem: ../../assets/images/chave-encanamento.jpg
+imagemAlt: "Técnico usando chave de grifo no encanamento do banheiro durante atendimento de desentupimento"
 faq:
   - pergunta: "O que mais causa entupimento de vaso sanitário?"
     resposta: "O descarte de papel em excesso, cotonetes, sabonetes, lenços úmidos e outros resíduos que não deveriam ir para o vaso é uma das causas mais comuns de congestionamento no banheiro."

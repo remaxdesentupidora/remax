@@ -5,7 +5,8 @@ h1: "Desentupidora de Esgoto"
 resumo: "Realizamos o desentupimento e a limpeza do esgoto com hidrojateamento, de forma rápida e eficaz."
 ordem: 2
 destaqueHome: true
-imagem: ../../assets/images/chave-encanamento.jpg
+imagem: ../../assets/images/atendimento-cliente.png
+imagemAlt: "Técnico uniformizado da Desentupidora Remax cumprimentando uma cliente na chegada para o atendimento"
 faq:
   - pergunta: "Quando devo chamar uma desentupidora de esgoto?"
     resposta: "Sempre que notar encanamentos externos bloqueados, mau cheiro forte, refluxo em vários pontos ou lentidão generalizada no escoamento. Nesses casos, não vale esperar o problema se espalhar pela casa ou pelo condomínio."

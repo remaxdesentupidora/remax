@@ -6,6 +6,7 @@ resumo: "Fazemos a limpeza dos canos sem sujeira, com agilidade e garantia do se
 ordem: 3
 destaqueHome: true
 imagem: ../../assets/images/desentupidor-pia.jpg
+imagemAlt: "Técnico de uniforme azul desentupindo o sifão embaixo da pia"
 faq:
   - pergunta: "Por que a pia da cozinha entope com frequência?"
     resposta: "Restos de alimentos, borra de café, gordura e detergente mal enxaguado formam uma camada grudenta nos canos. Com o tempo, essa massa reduz a passagem da água e leva ao entupimento."
