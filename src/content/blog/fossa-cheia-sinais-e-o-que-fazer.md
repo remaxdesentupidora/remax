@@ -1,18 +1,11 @@
 ---
-title: "Fossa cheia: sinais e o que fazer em casa"
-seoTitle: Fossa cheia: sinais e o que fazer
+title: Fossa cheia — sinais e o que fazer em casa
+seoTitle: Fossa cheia — sinais e o que fazer
 description: Fossa cheia em Registro? Veja os sinais, o que fazer e o que evitar. Atendimento 24h da Desentupidora Remax no WhatsApp (13) 99620-2540 na região.
 pubDate: 2026-12-27
 image: ../../assets/images/chave-encanamento.jpg
 imageAlt: Ferramentas de encanador em bancada de trabalho
 servicoRelacionado: limpa-fossa
-faq:
-  - pergunta: Como saber se a fossa está cheia?
-    resposta: Os sinais mais comuns são escoamento lento, mau cheiro, borbulhas no vaso e retorno de água pelo ralo mais baixo. Quando vários sintomas aparecem juntos, é hora de pedir uma avaliação.
-  - pergunta: O que não devo fazer com a fossa cheia?
-    resposta: Evite despejar mais água na rede, não abra a fossa sem proteção e não use produtos químicos agressivos. O ideal é reduzir o uso e chamar atendimento profissional.
-  - pergunta: A fossa cheia pode afetar o vaso e a pia?
-    resposta: Sim. Quando a fossa não recebe mais efluente com facilidade, o esgoto pode ficar lento em vários pontos da casa, com odor e retorno pelos ralos e pelo vaso.
 ---
 
 A fossa é responsável por receber e tratar parte do esgoto de imóveis que não estão ligados à rede pública. Quando ela enche, os primeiros sinais aparecem no dia a dia: o vaso demora para esvaziar, a pia fica lenta, o ralo borbulha e o mau cheiro volta mesmo depois da limpeza. Entender esses avisos ajuda a agir antes que o esgoto retorne para dentro de casa.
