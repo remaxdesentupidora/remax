@@ -3,8 +3,8 @@ title: Fossa cheia — sinais e o que fazer em casa
 seoTitle: Fossa cheia — sinais e o que fazer
 description: Fossa cheia em Registro? Veja os sinais, o que fazer e o que evitar. Atendimento 24h da Desentupidora Remax no WhatsApp (13) 99620-2540 na região.
 pubDate: 2026-12-27
-image: ../../assets/images/chave-encanamento.jpg
-imageAlt: Ferramentas de encanador em bancada de trabalho
+imagem: ../../assets/images/chave-encanamento.jpg
+imagemAlt: Ferramentas de encanador em bancada de trabalho
 servicoRelacionado: limpa-fossa
 ---
 
