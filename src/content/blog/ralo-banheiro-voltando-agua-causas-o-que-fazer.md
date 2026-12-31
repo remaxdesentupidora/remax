@@ -1,7 +1,7 @@
 ---
 title: "Ralo do banheiro voltando água — causas e o que fazer no Vale do Ribeira"
-seoTitle: "Ralo do banheiro voltando água no Vale do Ribeira — (13) 99620-2540"
-description: "Ralo do banheiro voltando água no Vale do Ribeira? Veja as causas, o que fazer e quando chamar ajuda. Remax, WhatsApp (13) 99620-2540."
+seoTitle: "Ralo voltando água — (13) 99620-2540"
+description: "Ralo do banheiro voltando água no Vale do Ribeira? Veja as causas mais comuns, o que fazer em casa e quando chamar ajuda. Remax, WhatsApp (13) 99620-2540."
 pubDate: 2026-12-31
 imagem: "../../assets/images/ralo-banheiro-antes-1.jpg"
 imagemAlt: "Ralo de banheiro com acúmulo de sujeira antes da limpeza"
