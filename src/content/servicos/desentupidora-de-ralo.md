@@ -7,6 +7,11 @@ ordem: 5
 destaqueHome: true
 imagem: ../../assets/images/chave-encanamento.jpg
 imagemAlt: "Técnico usando chave de grifo no encanamento do banheiro durante atendimento de desentupimento"
+galeria:
+  - imagem: "../../assets/images/ralo-banheiro-antes-1.jpg"
+    imagemAlt: "Ralo de banheiro com esgoto retornando antes do desentupimento pela Desentupidora Remax"
+  - imagem: "../../assets/images/ralo-banheiro-antes-2.jpg"
+    imagemAlt: "Detalhe do ralo do banheiro durante atendimento real da Desentupidora Remax"
 faq:
   - pergunta: "Por que o ralo do banheiro entope com frequência?"
     resposta: "Cabelos, restos de sabonete e sujeira formam uma massa na grelha e no sifão do ralo. Com o tempo, essa massa segura a água do banho e o box começa a encher. A limpeza do ponto certo resolve sem precisar quebrar o piso."
