@@ -181,6 +181,20 @@ const ogImagem = imagem
 			</div>
 		</div>
 	</article>
+	{
+	servico.data.galeria && servico.data.galeria.length > 0 && (
+	<section class="section-space" aria-labelledby="servicos-reais">
+	<div class="container-site">
+	<h2 id="servicos-reais" class="text-slate-900">Serviços reais</h2>
+	<div class="mt-[var(--spacing-block)] grid gap-6 sm:grid-cols-2">
+	{servico.data.galeria.map((item) => (
+	<Image src={item.imagem} alt={item.imagemAlt} width={item.imagem.width} height={item.imagem.height} format="webp" quality="mid" loading="lazy" decoding="async" class="h-auto w-full rounded-2xl object-cover" />
+	))}
+	</div>
+	</div>
+	</section>
+	)
+	}
 
 	{
 		faqs.length > 0 && (
