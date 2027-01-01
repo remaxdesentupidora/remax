@@ -20,7 +20,7 @@
 	{
 		"id": "cidades-atendidas",
 		"pergunta": "Quais cidades vocês atendem?",
-		"resposta": "Registro e região do Vale do Ribeira: Cajati, Jacupiranga, Miracatu, Juquiá, Ilha Comprida, Iguape, Pariquera-Açu, Cananéia e Sete Barras; e a Baixada Santista: Santos, São Vicente, Praia Grande, Guarujá, Cubatão, Itanhaém, Peruíbe, Bertioga e Mongaguá.",
+		"resposta": "Registro e região do Vale do Ribeira: Cajati, Jacupiranga, Miracatu, Juquiá, Itariri, Eldorado, Ilha Comprida, Iguape, Pariquera-Açu, Cananéia e Sete Barras; e a Baixada Santista: Santos, São Vicente, Praia Grande, Guarujá, Cubatão, Itanhaém, Peruíbe, Bertioga e Mongaguá.",
 		"ordem": 4
 	},
 	{
@@ -135,6 +135,114 @@
 		"id": "miracatu-atendimento",
 		"pergunta": "O atendimento em Miracatu é 24 horas?",
 		"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
-		"ordem": 23
+		"ordem": 23,
+	},
+	{
+		"id": "juquia-bairros-atendidos",
+		"pergunta": "A Remax atende o Centro e os bairros ao longo da BR-116 em Juquiá?",
+		"resposta": "Sim. A Remax atende Juquiá 24 horas, incluindo o Centro e os bairros ao longo da BR-116. O orçamento é grátis e não há taxa de deslocamento.",
+		"ordem": 24
+	},
+	{
+		"id": "juquia-zona-rural",
+		"pergunta": "Vocês atendem os bairros às margens do rio Juquiá e a zona rural?",
+		"resposta": "Sim. A Remax atende os bairros às margens do rio Juquiá e a zona rural de Juquiá. Informe o bairro e o problema pelo WhatsApp (13) 99620-2540.",
+		"ordem": 25
+	},
+	{
+		"id": "juquia-limpa-fossa",
+		"pergunta": "Fazem limpa fossa em chácaras de Juquiá?",
+		"resposta": "Sim. A Remax oferece limpa fossa para chácaras e imóveis da zona rural de Juquiá. Informe a localidade pelo WhatsApp (13) 99620-2540.",
+		"ordem": 26
+	},
+	{
+		"id": "juquia-pontos-entupimento",
+		"pergunta": "Quais pontos de entupimento a Remax atende em Juquiá?",
+		"resposta": "A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário em Juquiá. A equipe também faz limpeza de caixa de gordura, limpa fossa e hidrojateamento.",
+		"ordem": 27
+	},
+	{
+		"id": "juquia-caixa-hidrojateamento",
+		"pergunta": "A Remax faz limpeza de caixa de gordura e hidrojateamento em Juquiá?",
+		"resposta": "Sim. A Remax oferece limpeza de caixa de gordura e hidrojateamento em Juquiá. Para contratar, fale pelo WhatsApp (13) 99620-2540 e informe o problema.",
+		"ordem": 28
+	},
+	{
+		"id": "juquia-atendimento",
+		"pergunta": "O atendimento em Juquiá é 24 horas?",
+		"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
+		"ordem": 29
+	},
+	{
+		"id": "itariri-bairros-atendidos",
+		"pergunta": "A Remax atende o Centro e os bairros rurais em Itariri?",
+		"resposta": "Sim. A Remax atende Itariri 24 horas, incluindo o Centro e os bairros rurais. O orçamento é grátis e não há taxa de deslocamento.",
+		"ordem": 30
+	},
+	{
+		"id": "itariri-casas-temporada",
+		"pergunta": "Vocês atendem casas de temporada no interior de Itariri?",
+		"resposta": "Sim. A Remax atende casas de temporada no interior de Itariri. Informe a localidade pelo WhatsApp (13) 99620-2540.",
+		"ordem": 31
+	},
+	{
+		"id": "itariri-limpa-fossa",
+		"pergunta": "Fazem limpa fossa em sítios de Itariri?",
+		"resposta": "Sim. A Remax oferece limpa fossa para sítios e imóveis da zona rural de Itariri. Informe a localidade pelo WhatsApp (13) 99620-2540.",
+		"ordem": 32
+	},
+	{
+		"id": "itariri-pontos-entupimento",
+		"pergunta": "Quais pontos de entupimento a Remax atende em Itariri?",
+		"resposta": "A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário em Itariri. A equipe também faz limpeza de caixa de gordura, limpa fossa e hidrojateamento.",
+		"ordem": 33
+	},
+	{
+		"id": "itariri-caixa-hidrojateamento",
+		"pergunta": "A Remax faz limpeza de caixa de gordura e hidrojateamento em Itariri?",
+		"resposta": "Sim. A Remax oferece limpeza de caixa de gordura e hidrojateamento em Itariri. Para contratar, fale pelo WhatsApp (13) 99620-2540 e informe o problema.",
+		"ordem": 34
+	},
+	{
+		"id": "itariri-atendimento",
+		"pergunta": "O atendimento em Itariri é 24 horas?",
+		"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
+		"ordem": 35
+	},
+	{
+		"id": "eldorado-bairros-atendidos",
+		"pergunta": "A Remax atende o Centro e Itapeúna em Eldorado?",
+		"resposta": "Sim. A Remax atende Eldorado 24 horas, incluindo o Centro e Itapeúna. O orçamento é grátis e não há taxa de deslocamento.",
+		"ordem": 36
+	},
+	{
+		"id": "eldorado-zona-rural",
+		"pergunta": "Vocês atendem pousadas e a zona rural de Eldorado?",
+		"resposta": "Sim. A Remax atende pousadas e a zona rural de Eldorado. Informe a localidade pelo WhatsApp (13) 99620-2540.",
+		"ordem": 37
+	},
+	{
+		"id": "eldorado-limpa-fossa",
+		"pergunta": "Fazem limpa fossa em Eldorado?",
+		"resposta": "Sim. A Remax oferece limpa fossa para imóveis de Eldorado, incluindo pousadas e chácaras. Informe a localidade pelo WhatsApp (13) 99620-2540.",
+		"ordem": 38
+	},
+	{
+		"id": "eldorado-pontos-entupimento",
+		"pergunta": "Quais pontos de entupimento a Remax atende em Eldorado?",
+		"resposta": "A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário em Eldorado. A equipe também faz limpeza de caixa de gordura, limpa fossa e hidrojateamento.",
+		"ordem": 39
+	},
+	{
+		"id": "eldorado-caixa-hidrojateamento",
+		"pergunta": "A Remax faz limpeza de caixa de gordura e hidrojateamento em Eldorado?",
+		"resposta": "Sim. A Remax oferece limpeza de caixa de gordura e hidrojateamento em Eldorado. Para contratar, fale pelo WhatsApp (13) 99620-2540 e informe o problema.",
+		"ordem": 40
+	},
+	{
+		"id": "eldorado-atendimento",
+		"pergunta": "O atendimento em Eldorado é 24 horas?",
+		"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
+		"ordem": 41
 	}
 ]
