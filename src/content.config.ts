@@ -34,6 +34,7 @@ const cidades = defineCollection({
 			uf: z.string(),
 			sede: z.boolean(),
 			bairros: z.array(z.string()).optional(),
+			altFoto: z.string().optional(),
 			/** true = gera /desentupidora-<id>/ (lista de bairros opcional) */
 			pagina: z.boolean().optional(),
 			tempoChegada: z.string().optional(),
