@@ -20,7 +20,7 @@
 	{
 		"id": "cidades-atendidas",
 		"pergunta": "Quais cidades vocês atendem?",
-		"resposta": "Registro e região do Vale do Ribeira: Cajati, Jacupiranga, Miracatu, Juquiá, Itariri, Eldorado, Ilha Comprida, Iguape, Pariquera-Açu, Cananéia, Apiaí, Pedro de Toledo, Ribeira, Barra do Turvo, Barra do Chapéu, Iporanga, Itapirapuã Paulista e Sete Barras; e a Baixada Santista: Santos, São Vicente, Praia Grande, Guarujá, Cubatão, Itanhaém, Peruíbe, Bertioga e Mongaguá.",
+		"resposta": "Registro (sede, com página própria) e região do Vale do Ribeira: Cajati, Jacupiranga, Miracatu, Juquiá, Itariri, Eldorado, Ilha Comprida, Iguape, Pariquera-Açu, Cananéia, Apiaí, Pedro de Toledo, Ribeira, Barra do Turvo, Barra do Chapéu, Iporanga, Itapirapuã Paulista e Sete Barras; e a Baixada Santista: Santos, São Vicente, Praia Grande, Guarujá, Cubatão, Itanhaém, Peruíbe, Bertioga e Mongaguá.",
 		"ordem": 4
 	},
 	{
@@ -496,5 +496,41 @@
 		"pergunta": "O orçamento em Itapirapuã Paulista é grátis?",
 		"resposta": "Sim. O orçamento é grátis, o atendimento funciona 24 horas e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
 		"ordem": 83
+	},
+	{
+		"id": "registro-local-1",
+		"pergunta": "A Desentupidora Remax atende Registro 24 horas?",
+		"resposta": "Sim. A Remax atende Registro 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. Fale pelo WhatsApp (13) 99620-2540.",
+		"ordem": 84
+	},
+	{
+		"id": "registro-local-2",
+		"pergunta": "Quais bairros de Registro a Remax atende?",
+		"resposta": "A Remax atende o Centro, Vila Nova, Jardim Virgínia, Vila Tupy, Caiçara e a zona rural de Registro. Informe o bairro e o serviço necessário pelo WhatsApp (13) 99620-2540.",
+		"ordem": 85
+	},
+	{
+		"id": "registro-local-3",
+		"pergunta": "Vocês fazem limpa fossa em casas e sítios de Registro?",
+		"resposta": "Sim. A Remax oferece limpa fossa em Registro, inclusive para casas fora do Centro e sítios. O orçamento é grátis e não há taxa de deslocamento.",
+		"ordem": 86
+	},
+	{
+		"id": "registro-local-4",
+		"pergunta": "A chuva forte de verão pode sobrecarregar ralos e redes em Registro?",
+		"resposta": "A chuva forte no verão pode sobrecarregar ralos e redes. A Remax atende entupimentos de ralos e tubulações em Registro; chame pelo WhatsApp (13) 99620-2540.",
+		"ordem": 87
+	},
+	{
+		"id": "registro-local-5",
+		"pergunta": "A Remax atende comércio, hospitais e escolas em Registro?",
+		"resposta": "Sim. A Remax atende comércios, hospitais, escolas e serviços em Registro com desentupimento de esgoto, pia, ralo e vaso, além de limpeza de caixa de gordura.",
+		"ordem": 88
+	},
+	{
+		"id": "registro-local-6",
+		"pergunta": "Quais serviços de desentupimento vocês fazem em Registro?",
+		"resposta": "A Remax atende esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento em Registro. O atendimento é 24 horas; chame pelo WhatsApp (13) 99620-2540.",
+		"ordem": 89
 	}
 ]

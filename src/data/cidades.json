@@ -3,7 +3,78 @@
 		"id": "registro",
 		"nome": "Registro",
 		"uf": "SP",
-		"sede": true
+		"sede": true,
+		"pagina": true,
+		"bairros": [
+			"Centro",
+			"Vila Nova",
+			"Jardim Virgínia",
+			"Vila Tupy",
+			"Caiçara",
+			"Zona rural",
+			"Sítios"
+		],
+		"foto": "../assets/images/ralo-banheiro-antes-1.jpg",
+		"altFoto": "Desentupimento de ralo em imóvel de Registro",
+		"metaDescription": "Desentupidora 24h em Registro: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. WhatsApp (13) 99620-2540.",
+		"introLocal": [
+			"A Desentupidora Remax atende Registro 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Chame pelo WhatsApp (13) 99620-2540.",
+			"Registro é a maior cidade e polo comercial do Vale do Ribeira, cortada pela BR-116 (Rodovia Régis Bittencourt) e às margens do rio Ribeira de Iguape. O comércio do Centro, hospitais, escolas e serviços atendem moradores de toda a região.",
+			"A Remax atende bairros como Vila Nova, Jardim Virgínia, Vila Tupy e Caiçara, além do Centro. Informe o bairro e o ponto do imóvel em que ocorre o entupimento ao solicitar atendimento.",
+			"Na zona rural há sítios e muitas casas com fossa fora do Centro. Em períodos de chuva forte no verão, ralos e redes podem ficar sobrecarregados; descreva os sinais para direcionar o atendimento."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "Polo comercial do Vale do Ribeira",
+				"texto": "Como maior cidade e polo comercial do Vale do Ribeira, Registro concentra comércio, hospitais, escolas e serviços que atendem toda a região. A Remax atende nesses imóveis problemas em esgoto, pia, ralo, vaso sanitário e caixa de gordura."
+			},
+			{
+				"titulo": "Comércio do Centro e BR-116",
+				"texto": "O comércio forte no Centro e a BR-116 (Rodovia Régis Bittencourt) fazem parte da rotina de Registro. A Remax oferece desentupimento de esgoto, pia, ralo e vaso, além de limpeza de caixa de gordura e hidrojateamento."
+			},
+			{
+				"titulo": "Bairros de Registro",
+				"texto": "O atendimento contempla Centro, Vila Nova, Jardim Virgínia, Vila Tupy e Caiçara. Ao chamar, informe o bairro e se o problema está na pia, no ralo, no vaso sanitário ou na tubulação de esgoto."
+			},
+			{
+				"titulo": "Chuva de verão e imóveis com fossa",
+				"texto": "A chuva forte no verão pode sobrecarregar ralos e redes. Fora do Centro, muitas casas têm fossa e há sítios na zona rural; a Remax oferece limpa fossa e também atende obstruções em tubulações."
+			}
+		],
+		"problemasComuns": [
+			"Entupimento na rede de esgoto em imóvel do Centro ou de outro bairro.",
+			"Pia de cozinha ou banheiro com escoamento lento.",
+			"Ralo sobrecarregado ou entupido após chuva forte de verão.",
+			"Vaso sanitário com obstrução em casa, comércio, escola ou serviço.",
+			"Caixa de gordura precisando de limpeza em imóvel comercial ou residencial.",
+			"Fossa em casa fora do Centro ou em sítio que precisa de limpa fossa."
+		],
+		"faqLocal": [
+			{
+				"pergunta": "A Desentupidora Remax atende Registro 24 horas?",
+				"resposta": "Sim. A Remax atende Registro 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. Fale pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "Quais bairros de Registro a Remax atende?",
+				"resposta": "A Remax atende o Centro, Vila Nova, Jardim Virgínia, Vila Tupy, Caiçara e a zona rural de Registro. Informe o bairro e o serviço necessário pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "Vocês fazem limpa fossa em casas e sítios de Registro?",
+				"resposta": "Sim. A Remax oferece limpa fossa em Registro, inclusive para casas fora do Centro e sítios. O orçamento é grátis e não há taxa de deslocamento."
+			},
+			{
+				"pergunta": "A chuva forte de verão pode sobrecarregar ralos e redes em Registro?",
+				"resposta": "A chuva forte no verão pode sobrecarregar ralos e redes. A Remax atende entupimentos de ralos e tubulações em Registro; chame pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "A Remax atende comércio, hospitais e escolas em Registro?",
+				"resposta": "Sim. A Remax atende comércios, hospitais, escolas e serviços em Registro com desentupimento de esgoto, pia, ralo e vaso, além de limpeza de caixa de gordura."
+			},
+			{
+				"pergunta": "Quais serviços de desentupimento vocês fazem em Registro?",
+				"resposta": "A Remax atende esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento em Registro. O atendimento é 24 horas; chame pelo WhatsApp (13) 99620-2540."
+			}
+		]
 	},
 	{
 		"id": "cajati",
