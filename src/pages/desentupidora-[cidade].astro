@@ -20,7 +20,7 @@ export async function getStaticPaths() {
 }
 
 const { cidade } = Astro.props;
-const nome = cidade.data.nome; const tituloPadrao = `Desentupidora em ${nome} SP 24h | Desentupidora Remax`; const titulo = tituloPadrao.length > 60 ? `Desentupidora em ${nome} 24h | Desentupidora Remax` : tituloPadrao;
+const nome = cidade.data.nome; const tituloPadrao = `Desentupidora em ${nome} SP 24h | Desentupidora Remax`; const titulo = tituloPadrao.length > 60 ? `Desentupidora ${nome} 24h | Remax` : tituloPadrao;
 const bairros = cidade.data.bairros ?? [];
 const chegada = cidade.data.tempoChegada?.trim() ?? '';
 const problemas = (cidade.data.problemasComuns ?? []).filter((item) => item.trim());
