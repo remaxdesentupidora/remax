@@ -758,5 +758,221 @@
 			      "resposta": "O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame a Remax pelo WhatsApp (13) 99620-2540."
 			    }
 			  ]
-  }
+  },
+			{
+			  "id": "peruibe",
+			  "nome": "Peruíbe",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Stella Maris"
+			  ],
+			  "foto": "../assets/images/desentupidor-pia.jpg",
+			  "altFoto": "Desentupimento em Peruíbe",
+			  "metaDescription": "Desentupidora em Peruíbe 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis e sem taxa de deslocamento.",
+			  "introLocal": [
+			    "A Desentupidora Remax atende Peruíbe 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Para pedir atendimento, fale pelo WhatsApp (13) 99620-2540.",
+			    "No Centro e em Stella Maris, casas de veraneio e imóveis de uso diário podem ter entupimentos em pias, ralos, vasos sanitários e tubulações de esgoto. A equipe avalia o ponto do problema para direcionar o serviço.",
+			    "Em bairros mais afastados de Peruíbe, algumas casas utilizam fossa. A Remax também oferece limpa fossa, limpeza de caixa de gordura e hidrojateamento para tubulações de esgoto."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Centro de Peruíbe",
+			      "texto": "No Centro, o uso de cozinhas e banheiros pode resultar em pia, ralo ou vaso sanitário com escoamento lento. Quando mais de um ponto apresenta problema, a avaliação ajuda a verificar se a obstrução também envolve a tubulação de esgoto."
+			    },
+			    {
+			      "titulo": "Stella Maris",
+			      "texto": "Em Stella Maris, um entupimento pode aparecer na pia, no ralo ou no vaso sanitário. Informar qual ponto parou de escoar e se há retorno de água ajuda a equipe a avaliar a situação."
+			    },
+			    {
+			      "titulo": "Ruínas do Abarebebê e casas de veraneio",
+			      "texto": "Na região das Ruínas do Abarebebê e em casas de veraneio, a ocupação pode variar conforme a temporada. Ao usar o imóvel, observe o escoamento da pia, dos ralos, do vaso sanitário e da rede de esgoto."
+			    },
+			    {
+			      "titulo": "Fossas em bairros afastados",
+			      "texto": "Casas em bairros mais afastados podem utilizar fossa e precisar de limpa fossa. Para obstruções na tubulação, a Remax também oferece desentupimento de esgoto e hidrojateamento; a limpeza de caixa de gordura atende o sistema da cozinha."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Esgoto obstruído em residência ou casa de veraneio",
+			    "Pia de cozinha ou banheiro com escoamento lento",
+			    "Ralo entupido em banheiro ou área externa",
+			    "Vaso sanitário com dificuldade de escoamento",
+			    "Caixa de gordura precisando de limpeza",
+			    "Fossa que precisa de limpa fossa ou tubulação que requer hidrojateamento"
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende o Centro e Stella Maris em Peruíbe?",
+			      "resposta": "Sim. A Remax atende Peruíbe 24 horas, incluindo o Centro e Stella Maris. Para solicitar atendimento, informe o bairro e o problema pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês atendem casas de veraneio em Peruíbe?",
+			      "resposta": "Sim. A Remax atende casas de veraneio com desentupimento de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura, limpa fossa e hidrojateamento."
+			    },
+			    {
+			      "pergunta": "Fazem limpa fossa em bairros afastados de Peruíbe?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Peruíbe. Informe a localização pelo WhatsApp (13) 99620-2540 para solicitar atendimento."
+			    },
+			    {
+			      "pergunta": "A Remax limpa caixa de gordura em Peruíbe?",
+			      "resposta": "Sim. A limpeza de caixa de gordura está entre os serviços oferecidos em Peruíbe. O orçamento é grátis; fale pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês fazem hidrojateamento em Peruíbe?",
+			      "resposta": "Sim. A Remax oferece hidrojateamento para tubulações de esgoto. A equipe avalia o problema para indicar o serviço adequado."
+			    },
+			    {
+			      "pergunta": "O atendimento é 24 horas e há taxa de deslocamento?",
+			      "resposta": "O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame a Remax pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
+			},
+			{
+			  "id": "bertioga",
+			  "nome": "Bertioga",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Riviera de São Lourenço",
+			    "Indaiá",
+			    "Boraceia"
+			  ],
+			  "foto": "../assets/images/chave-encanamento.jpg",
+			  "altFoto": "Desentupimento em Bertioga",
+			  "metaDescription": "Desentupidora em Bertioga 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis e sem taxa de deslocamento.",
+			  "introLocal": [
+			    "A Desentupidora Remax atende Bertioga 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Peça atendimento pelo WhatsApp (13) 99620-2540.",
+			    "No Centro, na Riviera de São Lourenço, em Indaiá e Boraceia, condomínios e casas de temporada podem ter maior uso das instalações em determinados períodos. A Remax avalia entupimentos em cozinhas, banheiros e tubulações de esgoto.",
+			    "Além do desentupimento, a equipe oferece limpeza de caixa de gordura, limpa fossa e hidrojateamento. Ao entrar em contato, informe o bairro e onde percebeu a dificuldade de escoamento."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Centro de Bertioga",
+			      "texto": "No Centro, problemas de escoamento podem surgir na pia, no ralo, no vaso sanitário ou na tubulação de esgoto. Identificar os pontos afetados ajuda a equipe a avaliar o chamado."
+			    },
+			    {
+			      "titulo": "Riviera de São Lourenço",
+			      "texto": "Na Riviera de São Lourenço, condomínios e imóveis de temporada podem ter períodos de ocupação mais intensa. A Remax atende entupimentos de esgoto e pontos internos, além de limpeza de caixa de gordura e limpa fossa."
+			    },
+			    {
+			      "titulo": "Indaiá e Boraceia",
+			      "texto": "Em Indaiá e Boraceia, casas e condomínios podem precisar de desentupimento em cozinhas e banheiros. Pia, ralo e vaso sanitário são pontos distintos; a avaliação considera também se há sinais na rede de esgoto."
+			    },
+			    {
+			      "titulo": "Condomínios e temporada",
+			      "texto": "Na temporada, o uso das instalações em condomínios e casas pode aumentar. A Remax oferece desentupimento de esgoto e hidrojateamento, além de limpeza de caixa de gordura e limpa fossa."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Esgoto obstruído em residência ou condomínio",
+			    "Pia de cozinha com escoamento lento",
+			    "Ralo de banheiro ou área externa entupido",
+			    "Vaso sanitário com dificuldade de escoamento",
+			    "Caixa de gordura precisando de limpeza",
+			    "Necessidade de limpa fossa ou hidrojateamento"
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende Centro, Riviera de São Lourenço, Indaiá e Boraceia?",
+			      "resposta": "Sim. A Remax atende Bertioga 24 horas, incluindo esses locais. Informe o bairro e o problema pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês atendem condomínios e casas de temporada?",
+			      "resposta": "Sim. A Remax atende condomínios e imóveis de temporada em Bertioga com desentupimento de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura e limpa fossa."
+			    },
+			    {
+			      "pergunta": "A Remax faz limpa fossa em Bertioga?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Bertioga. Para solicitar atendimento, informe o bairro pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês fazem limpeza de caixa de gordura?",
+			      "resposta": "Sim. A limpeza de caixa de gordura está entre os serviços oferecidos em Bertioga. O orçamento é grátis; entre em contato pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Quando é indicado o hidrojateamento?",
+			      "resposta": "O hidrojateamento é oferecido para tubulações de esgoto. A equipe avalia os sinais informados para direcionar o serviço."
+			    },
+			    {
+			      "pergunta": "O atendimento é 24 horas e o orçamento é grátis?",
+			      "resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame a Remax pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
+			},
+			{
+			  "id": "mongagua",
+			  "nome": "Mongaguá",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Agenor de Campos",
+			    "Vera Cruz"
+			  ],
+			  "foto": "../assets/images/ralo-banheiro-antes-1.jpg",
+			  "altFoto": "Desentupimento em Mongaguá",
+			  "metaDescription": "Desentupidora em Mongaguá 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis e sem taxa de deslocamento.",
+			  "introLocal": [
+			    "A Desentupidora Remax atende Mongaguá 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Para pedir atendimento, fale pelo WhatsApp (13) 99620-2540.",
+			    "No Centro, em Agenor de Campos e em Vera Cruz, casas de veraneio e imóveis de temporada podem ter uso mais intenso em algumas épocas. A Remax atende entupimentos em pias, ralos, vasos sanitários e tubulações de esgoto.",
+			    "A equipe também oferece limpeza de caixa de gordura, limpa fossa e hidrojateamento. Informe o bairro e o ponto afetado para solicitar atendimento."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Centro de Mongaguá",
+			      "texto": "No Centro, a pia, o ralo e o vaso sanitário podem apresentar escoamento lento ou obstrução. Quando o problema aparece em mais de um ponto, vale relatar os sinais na tubulação de esgoto ao solicitar atendimento."
+			    },
+			    {
+			      "titulo": "Agenor de Campos",
+			      "texto": "Em Agenor de Campos, casas e imóveis de temporada podem precisar de desentupimento em cozinhas e banheiros. A avaliação considera se a obstrução está na pia, no ralo, no vaso ou na rede de esgoto."
+			    },
+			    {
+			      "titulo": "Vera Cruz",
+			      "texto": "Em Vera Cruz, um entupimento pode afetar pontos individuais ou o escoamento da tubulação. Descreva onde há água parada ou retorno para ajudar a equipe a avaliar a situação."
+			    },
+			    {
+			      "titulo": "Casas de veraneio e temporada",
+			      "texto": "Em casas de veraneio e imóveis de temporada, períodos de ocupação podem alternar com momentos de pouco uso. A Remax atende desentupimentos e oferece limpeza de caixa de gordura, limpa fossa e hidrojateamento."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Esgoto obstruído em casa de veraneio ou imóvel de temporada",
+			    "Pia de cozinha ou banheiro com escoamento lento",
+			    "Ralo entupido em banheiro ou área externa",
+			    "Vaso sanitário com dificuldade de escoamento",
+			    "Caixa de gordura precisando de limpeza",
+			    "Necessidade de limpa fossa ou hidrojateamento"
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende Centro, Agenor de Campos e Vera Cruz?",
+			      "resposta": "Sim. A Remax atende Mongaguá 24 horas, incluindo esses locais. Para solicitar atendimento, informe o bairro pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês atendem casas de veraneio em Mongaguá?",
+			      "resposta": "Sim. A Remax atende casas de veraneio e imóveis de temporada com desentupimento de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura e limpa fossa."
+			    },
+			    {
+			      "pergunta": "Fazem limpa fossa em Mongaguá?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Mongaguá. Informe o bairro pelo WhatsApp (13) 99620-2540 para solicitar atendimento."
+			    },
+			    {
+			      "pergunta": "A Remax limpa caixa de gordura?",
+			      "resposta": "Sim. A limpeza de caixa de gordura está entre os serviços oferecidos em Mongaguá. O orçamento é grátis; fale pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês fazem hidrojateamento em Mongaguá?",
+			      "resposta": "Sim. A Remax oferece hidrojateamento para tubulações de esgoto. A equipe avalia o problema para indicar o serviço adequado."
+			    },
+			    {
+			      "pergunta": "Como pedir atendimento em Mongaguá?",
+			      "resposta": "O atendimento funciona 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame pelo WhatsApp (13) 99620-2540 e informe o bairro e o problema."
+			    }
+			  ]
+			}
 ]
