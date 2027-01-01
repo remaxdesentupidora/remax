@@ -28,5 +28,113 @@
 		"pergunta": "Como é feito o desentupimento de esgoto?",
 		"resposta": "Utilizamos hidrojateamento, que desobstrui e limpa a tubulação de forma rápida e eficaz.",
 		"ordem": 5
+	},
+	{
+		"id": "iguape-bairros-atendidos",
+		"pergunta": "A Remax atende o Centro histórico, Rocio, Icapara e Barra do Ribeira?",
+		"resposta": "Sim. A Remax atende Iguape 24 horas, incluindo o Centro histórico, Rocio, Icapara e Barra do Ribeira. Informe a localidade pelo WhatsApp (13) 99620-2540.",
+		"ordem": 6
+	},
+	{
+		"id": "iguape-casas-antigas",
+		"pergunta": "A Remax atende casas antigas no Centro histórico de Iguape?",
+		"resposta": "Sim. A Remax atende desentupimentos em casas antigas do Centro histórico, incluindo esgoto, pia, ralo e vaso sanitário.",
+		"ordem": 7
+	},
+	{
+		"id": "iguape-servicos",
+		"pergunta": "Quais serviços de desentupimento vocês fazem em Iguape?",
+		"resposta": "A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura, limpa fossa e hidrojateamento.",
+		"ordem": 8
+	},
+	{
+		"id": "iguape-limpa-fossa",
+		"pergunta": "Vocês fazem limpa fossa em Iguape?",
+		"resposta": "Sim. A Remax oferece limpa fossa em Iguape. Para solicitar atendimento, fale pelo WhatsApp (13) 99620-2540.",
+		"ordem": 9
+	},
+	{
+		"id": "iguape-caixa-hidrojateamento",
+		"pergunta": "A Remax limpa caixa de gordura e faz hidrojateamento em Iguape?",
+		"resposta": "Sim. A Remax oferece os dois serviços em Iguape. Descreva o problema pelo WhatsApp (13) 99620-2540 para solicitar atendimento.",
+		"ordem": 10
+	},
+	{
+		"id": "iguape-orcamento",
+		"pergunta": "O orçamento em Iguape é grátis e o atendimento funciona 24 horas?",
+		"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame pelo WhatsApp (13) 99620-2540.",
+		"ordem": 11
+	},
+	{
+		"id": "jacupiranga-bairros-atendidos",
+		"pergunta": "A Remax atende o Centro e os bairros rurais de Jacupiranga?",
+		"resposta": "Sim. A Remax atende Jacupiranga 24 horas, incluindo o Centro e os bairros rurais. Informe a localidade e o problema pelo WhatsApp (13) 99620-2540.",
+		"ordem": 12
+	},
+	{
+		"id": "jacupiranga-limpa-fossa",
+		"pergunta": "Vocês fazem limpa fossa em sítios de Jacupiranga?",
+		"resposta": "Sim. A Remax oferece limpa fossa em Jacupiranga, inclusive para sítios. Para solicitar atendimento, chame no WhatsApp (13) 99620-2540.",
+		"ordem": 13
+	},
+	{
+		"id": "jacupiranga-desentupimento",
+		"pergunta": "A Remax desentope esgoto, pia, ralo e vaso sanitário?",
+		"resposta": "Sim. A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário em Jacupiranga. Descreva o ponto afetado pelo WhatsApp (13) 99620-2540.",
+		"ordem": 14
+	},
+	{
+		"id": "jacupiranga-caixa-gordura",
+		"pergunta": "Vocês fazem limpeza de caixa de gordura em Jacupiranga?",
+		"resposta": "Sim. A limpeza de caixa de gordura está entre os serviços oferecidos em Jacupiranga. O orçamento é grátis; fale pelo WhatsApp (13) 99620-2540.",
+		"ordem": 15
+	},
+	{
+		"id": "jacupiranga-hidrojateamento",
+		"pergunta": "A Remax oferece hidrojateamento em Jacupiranga?",
+		"resposta": "Sim. A Remax oferece hidrojateamento para tubulações de esgoto em Jacupiranga. A equipe avalia o problema para indicar o atendimento adequado.",
+		"ordem": 16
+	},
+	{
+		"id": "jacupiranga-atendimento",
+		"pergunta": "O atendimento em Jacupiranga é 24 horas e sem taxa de deslocamento?",
+		"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame no WhatsApp (13) 99620-2540.",
+		"ordem": 17
+	},
+	{
+		"id": "miracatu-bairros-atendidos",
+		"pergunta": "A Remax atende o Centro e os bairros ao longo da BR-116 em Miracatu?",
+		"resposta": "Sim. A Remax atende Miracatu 24 horas, incluindo o Centro e os bairros ao longo da BR-116. Informe sua localidade pelo WhatsApp (13) 99620-2540.",
+		"ordem": 18
+	},
+	{
+		"id": "miracatu-zona-rural",
+		"pergunta": "Vocês atendem a zona rural e chácaras de Miracatu?",
+		"resposta": "Sim. A Remax atende a zona rural e chácaras de Miracatu com desentupimento, limpeza de caixa de gordura e limpa fossa.",
+		"ordem": 19
+	},
+	{
+		"id": "miracatu-limpa-fossa",
+		"pergunta": "Fazem limpa fossa para fossas sépticas em Miracatu?",
+		"resposta": "Sim. A Remax oferece limpa fossa para imóveis em Miracatu. Informe a localidade pelo WhatsApp (13) 99620-2540 para solicitar o serviço.",
+		"ordem": 20
+	},
+	{
+		"id": "miracatu-pontos-entupimento",
+		"pergunta": "Quais pontos de entupimento a Remax atende em Miracatu?",
+		"resposta": "A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário em Miracatu. A equipe avalia onde está a obstrução.",
+		"ordem": 21
+	},
+	{
+		"id": "miracatu-caixa-hidrojateamento",
+		"pergunta": "A Remax faz limpeza de caixa de gordura e hidrojateamento?",
+		"resposta": "Sim. A Remax oferece limpeza de caixa de gordura e hidrojateamento em Miracatu. Para consultar o atendimento, chame no WhatsApp (13) 99620-2540.",
+		"ordem": 22
+	},
+	{
+		"id": "miracatu-atendimento",
+		"pergunta": "O atendimento em Miracatu é 24 horas?",
+		"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
+		"ordem": 23
 	}
 ]
