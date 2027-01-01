@@ -22,7 +22,7 @@ A máquina rotativa não resolve quando o entupimento não é um ponto único, m
 
 Outro caso é a raiz de árvore dentro da tubulação. A máquina rotativa corta parte da raiz, mas o restante continua crescendo e entupindo de novo. O hidrojateamento remove os resíduos e limpa o trecho, e a equipe pode avaliar se há necessidade de outro cuidado na tubulação. Também é comum a máquina rotativa não resolver quando a obstrução está muito longe do ponto de acesso, em uma rede longa de esgoto, ou quando há vários pontos de entupimento ao mesmo tempo.
 
-Se o seu imóvel já passou por desentupimento com máquina rotativa e o problema voltou em poucos dias ou semanas, vale pedir uma avaliação com hidrojateamento. Veja também o artigo sobre [ralo do banheiro voltando água](/blog/ralo-banheiro-voltando-agua-causas-o-que-fazer), com as causas mais comuns e o que fazer em casa, e o guia sobre [cheiro de esgoto no banheiro](/blog/cheiro-de-esgoto-no-banheiro-causas-e-solucoes).
+Se o seu imóvel já passou por desentupimento com máquina rotativa e o problema voltou em poucos dias ou semanas, vale pedir uma avaliação com hidrojateamento. Veja também o artigo sobre [ralo do banheiro voltando água](/blog/ralo-banheiro-voltando-agua-causas-o-que-fazer), com as causas mais comuns e o que fazer em casa, e o guia sobre [fossa cheia: sinais e o que fazer](/blog/fossa-cheia-sinais-o-que-fazer).
 
 ## Sinais de que o caso pede hidrojateamento
 
@@ -34,13 +34,13 @@ Também pedem avaliação com hidrojateamento os casos de retorno de esgoto pela
 
 O atendimento começa pela identificação do trecho afetado e do tipo de obstrução. A equipe avalia o ponto entupido, a caixa de inspeção e, quando necessário, a rede até a ligação com o esgoto público ou com a fossa. Com o diagnóstico feito, o hidrojateamento é aplicado no trecho, com a pressão adequada para limpar sem danificar a tubulação.
 
-Durante o serviço, é importante que o acesso à caixa de inspeção e ao ponto entupido esteja livre. Depois da limpeza, a água volta a descer e a equipe pode orientar sobre os cuidados para o problema não voltar. Em imóveis com fossa, a Remax também faz limpa fossa, e a avaliação pode incluir a fossa quando o problema está ligado a ela.
+Durante o serviço, é importante que o acesso à caixa de inspeção e ao ponto entupido esteja livre. Depois da limpeza, a água volta a descer e a equipe pode orientar sobre os cuidados para o problema não voltar. Em imóveis com fossa, a Remax também faz limpa fossa, e a avaliação pode incluir a fossa quando o problema está ligado a ela. Veja também [de quanto em quanto tempo limpar a fossa séptica](/blog/fossa-septica-de-quanto-em-quanto-tempo-limpar).
 
 ## O que não fazer quando a rotativa não resolve?
 
 Quando a máquina rotativa não resolve, não adianta insistir com o mesmo método nem jogar soda cáustica, ácido ou outros produtos corrosivos no ralo. Esses produtos atacam a tubulação, podem endurecer a gordura e colocam quem está em casa em risco. Também não tente desmontar a tubulação por conta própria nem usar cabos improvisados, porque eles podem ficar presos, furar o cano e transformar um entupimento em obra.
 
-Não jogue mais água no ponto entupido para tentar empurrar a obstrução: a água pode voltar pelo ralo ou pelo vaso. O correto é parar o uso do ponto afetado, fechar o registro se houver risco de transbordo e chamar a equipe pelo WhatsApp (13) 99620-2540. Para saber o que não deve ir para o vaso, veja o artigo [o que não jogar no vaso sanitário](/blog/o-que-nao-jogar-no-vaso-sanitario-entupimento-e-prejuizo).
+Não jogue mais água no ponto entupido para tentar empurrar a obstrução: a água pode voltar pelo ralo ou pelo vaso. O correto é parar o uso do ponto afetado, fechar o registro se houver risco de transbordo e chamar a equipe pelo WhatsApp (13) 99620-2540.
 
 ## Hidrojateamento no Vale do Ribeira: quando chamar a Remax?
 
