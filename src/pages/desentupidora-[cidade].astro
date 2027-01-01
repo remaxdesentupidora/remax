@@ -20,7 +20,7 @@ export async function getStaticPaths() {
 }
 
 const { cidade } = Astro.props;
-const nome = cidade.data.nome;
+const nome = cidade.data.nome; const tituloPadrao = `Desentupidora em ${nome} SP 24h | Desentupidora Remax`; const titulo = tituloPadrao.length > 60 ? `Desentupidora em ${nome} 24h | Desentupidora Remax` : tituloPadrao;
 const bairros = cidade.data.bairros ?? [];
 const chegada = cidade.data.tempoChegada?.trim() ?? '';
 const problemas = (cidade.data.problemasComuns ?? []).filter((item) => item.trim());
@@ -109,7 +109,7 @@ const faqJsonLd = {
 ---
 
 <BaseLayout
-	title={`Desentupidora em ${nome} SP 24h | Desentupidora Remax`}
+	title={titulo}
 	description={cidade.data.metaDescription ??
 		`Desentupidora 24 horas em ${nome} SP. Atendemos todos os bairros: vaso, pia, ralo, esgoto, limpa-fossa e caixa de gordura. Orçamento grátis.`}
 	exactTitle={true}
