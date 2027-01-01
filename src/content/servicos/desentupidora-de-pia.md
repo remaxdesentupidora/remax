@@ -58,7 +58,7 @@ Avaliamos o comportamento da pia, o sifão e o acesso ao ramal para localizar on
 
 Sabemos **onde mexer para limpar os canos sem fazer sujeira**, com rapidez e atenção para que o problema não se repita por resíduo deixado no trecho. Conforme o caso, a intervenção envolve a remoção do material retido no sifão e a desobstrução do ramal, sempre buscando preservar as conexões e o acabamento do ambiente.
 
-Ao final, testamos o escoamento e explicamos o que encontramos, quando isso ajudar na prevenção. O serviço tem garantia do serviço executado, o orçamento é gratuito (o valor é informado após a avaliação e só seguimos com a sua aprovação) e não cobramos taxa de deslocamento em Registro e região do Vale do Ribeira.
+Ao final, testamos o escoamento e explicamos o que encontramos, quando isso ajudar na prevenção. Atendemos 24 horas, o orçamento é gratuito (o valor é informado após a avaliação e só seguimos com a sua aprovação) e não cobramos taxa de deslocamento em Registro e região do Vale do Ribeira.
 
 ## Como evitar novos entupimentos
 
