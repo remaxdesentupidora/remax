@@ -86,14 +86,145 @@
 		"nome": "Jacupiranga",
 		"uf": "SP",
 		"sede": false,
-		"pagina": false
+		"pagina": true,
+		"bairros": [
+			"Centro",
+			"Bairros rurais",
+			"Sítios"
+		],
+		"foto": "../assets/images/ralo-banheiro-antes-2.jpg",
+		"altFoto": "Desentupimento em Jacupiranga",
+		"metaDescription": "Desentupidora em Jacupiranga 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Atende sítios e área rural. Orçamento grátis.",
+		"introLocal": [
+			"Sim. A Desentupidora Remax atende Jacupiranga 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento; chame no WhatsApp (13) 99620-2540.",
+			"No Centro e nos bairros rurais de Jacupiranga, a agricultura da banana faz parte do contexto local. Em sítios, fossas também podem precisar de limpa fossa, enquanto obstruções em pias, ralos, vasos e tubulações pedem avaliação do ponto afetado.",
+			"Ao solicitar atendimento, informe se o imóvel fica no Centro, em bairro rural ou em sítio, e descreva o problema. A Remax atende entupimentos de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura e hidrojateamento."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "Centro de Jacupiranga",
+				"texto": "No Centro, a dificuldade pode aparecer na pia, no ralo, no vaso sanitário ou na tubulação de esgoto. Relatar quais pontos foram afetados ajuda a direcionar o atendimento ao tipo de desentupimento necessário."
+			},
+			{
+				"titulo": "Bairros rurais e agricultura da banana",
+				"texto": "Nos bairros rurais, a agricultura da banana integra as atividades locais. Em casas e propriedades dessa região, a Remax atende obstruções de esgoto e de pontos internos, como pia, ralo e vaso sanitário."
+			},
+			{
+				"titulo": "Fossas em sítios",
+				"texto": "Sítios de Jacupiranga podem utilizar fossas. Quando a necessidade é a limpeza da fossa, o serviço oferecido é limpa fossa; se o problema estiver na tubulação, a equipe avalia o desentupimento ou o hidrojateamento."
+			},
+			{
+				"titulo": "Caixa de gordura e tubulações",
+				"texto": "A caixa de gordura atende a cozinha e pode precisar de limpeza quando há acúmulo. Para água que não escoa na pia, no ralo ou no vaso, a avaliação distingue o ponto interno de uma obstrução na rede de esgoto."
+			}
+		],
+		"problemasComuns": [
+			"Obstrução na tubulação de esgoto",
+			"Pia de cozinha ou banheiro com escoamento lento",
+			"Ralo entupido em residência ou sítio",
+			"Vaso sanitário com dificuldade de escoamento",
+			"Caixa de gordura precisando de limpeza",
+			"Fossa em sítio que precisa de limpa fossa ou tubulação que requer hidrojateamento"
+		],
+		"faqLocal": [
+			{
+				"pergunta": "A Remax atende o Centro e os bairros rurais de Jacupiranga?",
+				"resposta": "Sim. A Remax atende Jacupiranga 24 horas, incluindo o Centro e os bairros rurais. Informe a localidade e o problema pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "Vocês fazem limpa fossa em sítios de Jacupiranga?",
+				"resposta": "Sim. A Remax oferece limpa fossa em Jacupiranga, inclusive para sítios. Para solicitar atendimento, chame no WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "A Remax desentope esgoto, pia, ralo e vaso sanitário?",
+				"resposta": "Sim. A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário em Jacupiranga. Descreva o ponto afetado pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "Vocês fazem limpeza de caixa de gordura em Jacupiranga?",
+				"resposta": "Sim. A limpeza de caixa de gordura está entre os serviços oferecidos em Jacupiranga. O orçamento é grátis; fale pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "A Remax oferece hidrojateamento em Jacupiranga?",
+				"resposta": "Sim. A Remax oferece hidrojateamento para tubulações de esgoto em Jacupiranga. A equipe avalia o problema para indicar o atendimento adequado."
+			},
+			{
+				"pergunta": "O atendimento em Jacupiranga é 24 horas e sem taxa de deslocamento?",
+				"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame no WhatsApp (13) 99620-2540."
+			}
+		]
 	},
 	{
 		"id": "miracatu",
 		"nome": "Miracatu",
 		"uf": "SP",
 		"sede": false,
-		"pagina": false
+		"pagina": true,
+		"bairros": [
+			"Centro",
+			"Bairros ao longo da BR-116",
+			"Zona rural",
+			"Chácaras"
+		],
+		"foto": "../assets/images/atendimento-cliente.png",
+		"altFoto": "Atendimento de desentupimento em Miracatu",
+		"metaDescription": "Desentupidora em Miracatu 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Atende zona rural e chácaras. Orçamento grátis.",
+		"introLocal": [
+			"Sim. A Desentupidora Remax atende Miracatu 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento; fale pelo WhatsApp (13) 99620-2540.",
+			"No Centro e nos bairros ao longo da BR-116, o atendimento pode envolver problemas em pontos diferentes da tubulação. Na zona rural e em chácaras de Miracatu, fossas sépticas também podem precisar de limpa fossa.",
+			"Informe se o imóvel fica no Centro, próximo à BR-116, na zona rural ou em uma chácara. A equipe atende entupimentos de esgoto, pia, ralo e vaso sanitário e também oferece limpeza de caixa de gordura e hidrojateamento."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "Centro de Miracatu",
+				"texto": "No Centro, um entupimento pode aparecer na pia, no ralo, no vaso sanitário ou no esgoto. A descrição dos pontos afetados ajuda a equipe a avaliar se a obstrução é localizada ou está na tubulação."
+			},
+			{
+				"titulo": "Bairros ao longo da BR-116",
+				"texto": "Nos bairros ao longo da BR-116, a Remax atende chamados de desentupimento de esgoto e de instalações internas. Ao entrar em contato, informe o bairro e se o problema está na pia, no ralo ou no vaso sanitário."
+			},
+			{
+				"titulo": "Zona rural e chácaras",
+				"texto": "Na zona rural e em chácaras de Miracatu, a necessidade pode envolver fossa séptica ou tubulação. A Remax oferece limpa fossa para a limpeza da fossa e desentupimento ou hidrojateamento para obstruções em tubulações."
+			},
+			{
+				"titulo": "Fossas sépticas",
+				"texto": "Quando uma fossa séptica precisa de limpeza, o serviço adequado é limpa fossa. Já a caixa de gordura é um ponto distinto do sistema; a Remax também oferece sua limpeza e avalia entupimentos de pia e esgoto."
+			}
+		],
+		"problemasComuns": [
+			"Esgoto com obstrução em casa ou chácara",
+			"Pia com escoamento lento ou parado",
+			"Ralo entupido em imóvel urbano ou rural",
+			"Vaso sanitário com dificuldade de escoamento",
+			"Caixa de gordura precisando de limpeza",
+			"Fossa séptica que precisa de limpa fossa ou tubulação que requer hidrojateamento"
+		],
+		"faqLocal": [
+			{
+				"pergunta": "A Remax atende o Centro e os bairros ao longo da BR-116 em Miracatu?",
+				"resposta": "Sim. A Remax atende Miracatu 24 horas, incluindo o Centro e os bairros ao longo da BR-116. Informe sua localidade pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "Vocês atendem a zona rural e chácaras de Miracatu?",
+				"resposta": "Sim. A Remax atende a zona rural e chácaras de Miracatu com desentupimento, limpeza de caixa de gordura e limpa fossa."
+			},
+			{
+				"pergunta": "Fazem limpa fossa para fossas sépticas em Miracatu?",
+				"resposta": "Sim. A Remax oferece limpa fossa para imóveis em Miracatu. Informe a localidade pelo WhatsApp (13) 99620-2540 para solicitar o serviço."
+			},
+			{
+				"pergunta": "Quais pontos de entupimento a Remax atende em Miracatu?",
+				"resposta": "A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário em Miracatu. A equipe avalia onde está a obstrução."
+			},
+			{
+				"pergunta": "A Remax faz limpeza de caixa de gordura e hidrojateamento?",
+				"resposta": "Sim. A Remax oferece limpeza de caixa de gordura e hidrojateamento em Miracatu. Para consultar o atendimento, chame no WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "O atendimento em Miracatu é 24 horas?",
+				"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540."
+			}
+		]
 	},
 	{
 		"id": "juquia",
@@ -188,7 +319,73 @@
 		"nome": "Iguape",
 		"uf": "SP",
 		"sede": false,
-		"pagina": false
+		"pagina": true,
+		"bairros": [
+			"Centro histórico",
+			"Rocio",
+			"Icapara",
+			"Barra do Ribeira"
+		],
+		"foto": "../assets/images/desentupidor-pia.jpg",
+		"altFoto": "Desentupimento em Iguape",
+		"metaDescription": "Desentupidora em Iguape 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Atende Centro, Rocio e região. Orçamento grátis.",
+		"introLocal": [
+			"Sim. A Desentupidora Remax atende Iguape 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento; fale pelo WhatsApp (13) 99620-2540.",
+			"No Centro histórico, casas antigas podem demandar atenção a pias, ralos, vasos sanitários e tubulações. Rocio, Icapara e Barra do Ribeira também fazem parte do contexto local de atendimento em Iguape.",
+			"O turismo religioso ligado à Festa do Bom Jesus integra a vida da cidade. Para qualquer ponto de atendimento, informe a localidade e se precisa de desentupimento de esgoto, pia, ralo ou vaso, limpeza de caixa de gordura, limpa fossa ou hidrojateamento."
+		],
+		"contextoLocal": [
+			{
+				"titulo": "Centro histórico e casas antigas",
+				"texto": "Em casas antigas do Centro histórico de Iguape, o chamado pode envolver pia, ralo, vaso sanitário ou esgoto. Informar qual ponto parou de escoar ajuda a equipe a avaliar a obstrução."
+			},
+			{
+				"titulo": "Rocio",
+				"texto": "No Rocio, a Remax atende problemas em instalações de cozinha e banheiro, como pia, ralo e vaso sanitário, além de obstruções na tubulação de esgoto."
+			},
+			{
+				"titulo": "Icapara e Barra do Ribeira",
+				"texto": "Em Icapara e na Barra do Ribeira, informe a localidade ao pedir atendimento. A equipe avalia se o problema está em pia, ralo, vaso sanitário ou rede de esgoto e direciona o serviço correspondente."
+			},
+			{
+				"titulo": "Turismo religioso e Festa do Bom Jesus",
+				"texto": "A Festa do Bom Jesus faz parte do turismo religioso de Iguape. A Remax atende a cidade com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento."
+			}
+		],
+		"problemasComuns": [
+			"Obstrução de esgoto em residência",
+			"Pia de cozinha ou banheiro sem escoamento adequado",
+			"Ralo entupido em casa antiga",
+			"Vaso sanitário com dificuldade de escoamento",
+			"Caixa de gordura precisando de limpeza",
+			"Fossa que precisa de limpa fossa ou tubulação que requer hidrojateamento"
+		],
+		"faqLocal": [
+			{
+				"pergunta": "A Remax atende o Centro histórico, Rocio, Icapara e Barra do Ribeira?",
+				"resposta": "Sim. A Remax atende Iguape 24 horas, incluindo o Centro histórico, Rocio, Icapara e Barra do Ribeira. Informe a localidade pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "A Remax atende casas antigas no Centro histórico de Iguape?",
+				"resposta": "Sim. A Remax atende desentupimentos em casas antigas do Centro histórico, incluindo esgoto, pia, ralo e vaso sanitário."
+			},
+			{
+				"pergunta": "Quais serviços de desentupimento vocês fazem em Iguape?",
+				"resposta": "A Remax atende desentupimento de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura, limpa fossa e hidrojateamento."
+			},
+			{
+				"pergunta": "Vocês fazem limpa fossa em Iguape?",
+				"resposta": "Sim. A Remax oferece limpa fossa em Iguape. Para solicitar atendimento, fale pelo WhatsApp (13) 99620-2540."
+			},
+			{
+				"pergunta": "A Remax limpa caixa de gordura e faz hidrojateamento em Iguape?",
+				"resposta": "Sim. A Remax oferece os dois serviços em Iguape. Descreva o problema pelo WhatsApp (13) 99620-2540 para solicitar atendimento."
+			},
+			{
+				"pergunta": "O orçamento em Iguape é grátis e o atendimento funciona 24 horas?",
+				"resposta": "Sim. O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame pelo WhatsApp (13) 99620-2540."
+			}
+		]
 	},
 	{
 		"id": "pariquera-acu",
