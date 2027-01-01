@@ -239,11 +239,6 @@
 			"statusCode": 301
 		},
 		{
-			"source": "/desentupidora-registro{/}?",
-			"destination": "/",
-			"statusCode": 301
-		},
-		{
 			"source": "/desentupidora-registro-servico-24h-especializado{/}?",
 			"destination": "/",
 			"statusCode": 301
