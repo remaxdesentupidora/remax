@@ -1383,5 +1383,289 @@
 			      "resposta": "O atendimento funciona 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame pelo WhatsApp (13) 99620-2540 e informe o bairro e o problema."
 			    }
 			  ]
+			},
+			{
+			  "id": "barra-do-turvo",
+			  "nome": "Barra do Turvo",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Zona rural"
+			  ],
+			  "foto": "../assets/images/atendimento-cliente.png",
+			  "altFoto": "Atendimento de desentupimento em Barra do Turvo",
+			  "metaDescription": "Desentupidora em Barra do Turvo 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis.",
+			  "introLocal": [
+			    "Sim. A Desentupidora Remax atende Barra do Turvo 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
+			    "Na divisa com o Paraná, entre os rios Turvo e Pardo, Barra do Turvo tem agricultura familiar e produção de banana, além de uma extensa zona rural. Em casas e propriedades com fossa, a limpeza pode ser necessária junto com o desentupimento dos pontos internos.",
+			    "No Centro pequeno e nas áreas rurais, a Remax atende problemas em esgoto, pia, ralo e vaso sanitário. Informe a localidade e onde ocorre o entupimento ao pedir atendimento."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Divisa com o Paraná",
+			      "texto": "Barra do Turvo fica na divisa com o Paraná. Para solicitar atendimento, informe se o imóvel fica no Centro ou na extensa zona rural e descreva o ponto afetado, como pia, ralo, vaso ou esgoto."
+			    },
+			    {
+			      "titulo": "Rios Turvo e Pardo",
+			      "texto": "Os rios Turvo e Pardo fazem parte do contexto local. Em imóveis próximos às áreas rurais, a equipe avalia se o problema está em um ponto interno, na tubulação de esgoto ou na fossa."
+			    },
+			    {
+			      "titulo": "Agricultura familiar e banana",
+			      "texto": "A agricultura familiar e a produção de banana integram a vida de Barra do Turvo. A Remax atende casas e propriedades com desentupimento de pia, ralo, vaso e esgoto, além de limpeza de caixa de gordura."
+			    },
+			    {
+			      "titulo": "Zona rural e fossas",
+			      "texto": "Na zona rural extensa, há imóveis que utilizam fossa. A Remax oferece limpa fossa e hidrojateamento, além de desentupimento de esgoto, pia, ralo e vaso sanitário."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Pia de cozinha com escoamento lento em casas do Centro ou da zona rural.",
+			    "Ralo de banheiro ou área externa entupido.",
+			    "Vaso sanitário com dificuldade de escoamento.",
+			    "Entupimento na tubulação de esgoto de uma casa ou propriedade rural.",
+			    "Caixa de gordura precisando de limpeza.",
+			    "Fossa cheia ou necessidade de hidrojateamento na zona rural."
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Desentupidora Remax atende Barra do Turvo 24 horas?",
+			      "resposta": "Sim. A Remax atende Barra do Turvo 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. Fale pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês atendem o Centro e a zona rural de Barra do Turvo?",
+			      "resposta": "Sim. O atendimento cobre o Centro pequeno e a extensa zona rural de Barra do Turvo. Informe a localidade e o problema pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "A Remax faz limpa fossa em Barra do Turvo?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Barra do Turvo. O orçamento é grátis e não há taxa de deslocamento; solicite pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Quais pontos a Remax desentope em Barra do Turvo?",
+			      "resposta": "A Remax atende entupimentos de esgoto, pia, ralo e vaso sanitário em Barra do Turvo, além de limpeza de caixa de gordura e hidrojateamento."
+			    },
+			    {
+			      "pergunta": "A Remax faz hidrojateamento e limpeza de caixa de gordura?",
+			      "resposta": "Sim. A Remax oferece hidrojateamento para tubulações e limpeza de caixa de gordura em Barra do Turvo. Informe o problema pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "O orçamento em Barra do Turvo é grátis?",
+			      "resposta": "Sim. O orçamento é grátis, o atendimento funciona 24 horas e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
+			},
+			{
+			  "id": "barra-do-chapeu",
+			  "nome": "Barra do Chapéu",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Zona rural"
+			  ],
+			  "foto": "../assets/images/chave-encanamento.jpg",
+			  "altFoto": "Desentupimento com ferramenta em Barra do Chapéu",
+			  "metaDescription": "Desentupidora em Barra do Chapéu 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis.",
+			  "introLocal": [
+			    "Sim. A Desentupidora Remax atende Barra do Chapéu 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Chame no WhatsApp (13) 99620-2540.",
+			    "Município serrano vizinho de Apiaí, Barra do Chapéu tem áreas de altitude, clima frio de serra e atividade agrícola. Em casas antigas, obstruções podem afetar pia, ralo, vaso ou a tubulação de esgoto.",
+			    "A Remax atende o Centro e a zona rural, onde há imóveis com fossas. Informe a localidade e os sinais do problema para solicitar desentupimento ou limpa fossa."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Município serrano vizinho de Apiaí",
+			      "texto": "Barra do Chapéu é um município serrano vizinho de Apiaí. A Remax atende o Centro e a zona rural com desentupimento de esgoto, pia, ralo e vaso sanitário."
+			    },
+			    {
+			      "titulo": "Altitude e clima frio de serra",
+			      "texto": "A altitude e o clima frio de serra fazem parte do contexto local. Ao solicitar atendimento, descreva se o escoamento parou na pia, no ralo ou no vaso, ou se há sinais na tubulação de esgoto."
+			    },
+			    {
+			      "titulo": "Agricultura e casas antigas",
+			      "texto": "A agricultura e as casas antigas estão entre as características de Barra do Chapéu. A equipe avalia o ponto de obstrução e oferece hidrojateamento para tubulações de esgoto."
+			    },
+			    {
+			      "titulo": "Zona rural e fossas",
+			      "texto": "Na zona rural, alguns imóveis utilizam fossa. A Remax oferece limpa fossa e limpeza de caixa de gordura, além dos serviços de desentupimento de pontos internos e esgoto."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Pia de cozinha entupida em casa antiga.",
+			    "Ralo com escoamento lento em banheiro ou área de serviço.",
+			    "Vaso sanitário com obstrução em imóvel residencial.",
+			    "Entupimento na tubulação de esgoto no Centro ou na zona rural.",
+			    "Caixa de gordura precisando de limpeza em casa ou comércio.",
+			    "Fossa cheia em imóvel rural ou necessidade de hidrojateamento."
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende Barra do Chapéu 24 horas?",
+			      "resposta": "Sim. A Remax atende Barra do Chapéu 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. Fale pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês atendem o Centro e a zona rural de Barra do Chapéu?",
+			      "resposta": "Sim. O atendimento cobre o Centro e a zona rural de Barra do Chapéu, inclusive imóveis com fossa. Informe a localidade pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "A Remax faz limpa fossa em Barra do Chapéu?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Barra do Chapéu, com orçamento grátis e sem taxa de deslocamento. Solicite pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Quais serviços de desentupimento vocês fazem em Barra do Chapéu?",
+			      "resposta": "A Remax atende esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura, limpa fossa e hidrojateamento em Barra do Chapéu."
+			    },
+			    {
+			      "pergunta": "A Remax atende casas antigas em Barra do Chapéu?",
+			      "resposta": "Sim. A Remax atende entupimentos em casas antigas de Barra do Chapéu e avalia se a obstrução está na pia, no ralo, no vaso ou na tubulação de esgoto."
+			    },
+			    {
+			      "pergunta": "O orçamento em Barra do Chapéu é grátis?",
+			      "resposta": "Sim. O orçamento é grátis, o atendimento funciona 24 horas e não há taxa de deslocamento. Chame pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
+			},
+			{
+			  "id": "iporanga",
+			  "nome": "Iporanga",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Zona rural"
+			  ],
+			  "foto": "../assets/images/desentupidor-pia.jpg",
+			  "altFoto": "Desentupimento de pia em Iporanga",
+			  "metaDescription": "Desentupidora em Iporanga 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis.",
+			  "introLocal": [
+			    "Sim. A Desentupidora Remax atende Iporanga 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540.",
+			    "Conhecida como capital das cavernas, Iporanga reúne o PETAR e o turismo de natureza, com pousadas e restaurantes que precisam manter cozinhas e banheiros em funcionamento. A Remax atende entupimentos e limpeza de caixa de gordura nesses estabelecimentos.",
+			    "Do Centro à zona rural e às comunidades quilombolas, imóveis podem utilizar fossas. A equipe também atende tubulações de esgoto e oferece limpa fossa e hidrojateamento."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Capital das cavernas e PETAR",
+			      "texto": "Iporanga é conhecida como capital das cavernas e abriga o PETAR. O turismo de natureza movimenta pousadas e restaurantes, onde problemas em pia, ralo, vaso ou esgoto podem atrapalhar a rotina."
+			    },
+			    {
+			      "titulo": "Pousadas e restaurantes",
+			      "texto": "Pousadas e restaurantes precisam manter cozinhas e banheiros em funcionamento. A Remax atende desentupimento de pia, ralo, vaso e esgoto, além da limpeza de caixa de gordura."
+			    },
+			    {
+			      "titulo": "Rio Ribeira e Centro",
+			      "texto": "O rio Ribeira faz parte do contexto de Iporanga, junto ao Centro e às áreas de visitação. A equipe avalia se o entupimento está em um ponto interno ou na tubulação de esgoto."
+			    },
+			    {
+			      "titulo": "Comunidades rurais, quilombolas e fossas",
+			      "texto": "Em comunidades rurais e quilombolas, há imóveis que utilizam fossa. A Remax oferece limpa fossa, hidrojateamento e desentupimento de esgoto, pia, ralo e vaso sanitário."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Pia de cozinha obstruída em pousada ou restaurante.",
+			    "Ralo de banheiro com escoamento lento em hospedagem.",
+			    "Vaso sanitário entupido em imóvel de turismo de natureza.",
+			    "Entupimento de esgoto em imóvel do Centro ou da zona rural.",
+			    "Caixa de gordura precisando de limpeza em restaurante.",
+			    "Fossa cheia em imóvel rural ou necessidade de hidrojateamento."
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende Iporanga 24 horas?",
+			      "resposta": "Sim. A Remax atende Iporanga 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. Fale pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês atendem pousadas e restaurantes em Iporanga?",
+			      "resposta": "Sim. A Remax atende pousadas e restaurantes em Iporanga com desentupimento de pia, ralo, vaso e esgoto e limpeza de caixa de gordura."
+			    },
+			    {
+			      "pergunta": "A Remax faz limpa fossa em Iporanga?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Iporanga, inclusive para imóveis rurais. O orçamento é grátis e não há taxa de deslocamento."
+			    },
+			    {
+			      "pergunta": "A Remax atende a zona rural e comunidades quilombolas de Iporanga?",
+			      "resposta": "Sim. A Remax atende a zona rural e comunidades quilombolas de Iporanga. Informe a localidade e o serviço necessário pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês fazem hidrojateamento e limpeza de caixa de gordura em Iporanga?",
+			      "resposta": "Sim. A Remax oferece hidrojateamento para tubulações e limpeza de caixa de gordura em Iporanga, além de desentupimento de esgoto, pia, ralo e vaso."
+			    },
+			    {
+			      "pergunta": "O orçamento em Iporanga é grátis e há taxa de deslocamento?",
+			      "resposta": "O orçamento em Iporanga é grátis e não há taxa de deslocamento. O atendimento funciona 24 horas; chame pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
+			},
+			{
+			  "id": "itapirapua-paulista",
+			  "nome": "Itapirapuã Paulista",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Zona rural"
+			  ],
+			  "foto": "../assets/images/ralo-banheiro-antes-1.jpg",
+			  "altFoto": "Desentupimento de ralo em Itapirapuã Paulista",
+			  "metaDescription": "Desentupidora em Itapirapuã Paulista 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis.",
+			  "introLocal": [
+			    "Sim. A Desentupidora Remax atende Itapirapuã Paulista 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Chame pelo WhatsApp (13) 99620-2540.",
+			    "Município serrano no Alto Ribeira, Itapirapuã Paulista tem agricultura, pecuária e clima frio. O Centro pequeno e a zona rural ampla apresentam diferentes necessidades de desentupimento em casas e propriedades.",
+			    "Na zona rural, imóveis com fossa podem precisar de limpa fossa. A Remax também atende obstruções em esgoto, pia, ralo e vaso, e oferece hidrojateamento e limpeza de caixa de gordura."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Município serrano no Alto Ribeira",
+			      "texto": "Itapirapuã Paulista fica na região serrana do Alto Ribeira. A Remax atende o Centro pequeno e as áreas rurais com desentupimento de esgoto e pontos internos."
+			    },
+			    {
+			      "titulo": "Agricultura e pecuária",
+			      "texto": "Agricultura e pecuária fazem parte do contexto local. Em casas e propriedades, a equipe atende problemas em pia, ralo, vaso sanitário e tubulação de esgoto."
+			    },
+			    {
+			      "titulo": "Clima frio de serra",
+			      "texto": "O clima frio de serra é uma característica de Itapirapuã Paulista. Ao entrar em contato, informe onde ocorre a obstrução para que a equipe avalie o serviço necessário."
+			    },
+			    {
+			      "titulo": "Zona rural ampla e fossas",
+			      "texto": "Na zona rural ampla, há imóveis com fossa. A Remax oferece limpa fossa, hidrojateamento e limpeza de caixa de gordura, além de desentupimento de esgoto, pia, ralo e vaso."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Pia de cozinha com escoamento lento em casa ou propriedade rural.",
+			    "Ralo de banheiro ou área de serviço entupido.",
+			    "Vaso sanitário com obstrução no Centro ou na zona rural.",
+			    "Entupimento na tubulação de esgoto de imóvel rural.",
+			    "Caixa de gordura precisando de limpeza em residência ou propriedade.",
+			    "Fossa cheia ou necessidade de hidrojateamento na zona rural."
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende Itapirapuã Paulista 24 horas?",
+			      "resposta": "Sim. A Remax atende Itapirapuã Paulista 24 horas com desentupimento de esgoto, pia, ralo e vaso, limpeza de caixa de gordura, limpa fossa e hidrojateamento. Fale pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês atendem o Centro e a zona rural de Itapirapuã Paulista?",
+			      "resposta": "Sim. O atendimento cobre o Centro pequeno e a ampla zona rural de Itapirapuã Paulista. Informe a localidade pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "A Remax faz limpa fossa em Itapirapuã Paulista?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Itapirapuã Paulista, com orçamento grátis e sem taxa de deslocamento. Solicite atendimento pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Quais serviços de desentupimento vocês fazem em Itapirapuã Paulista?",
+			      "resposta": "A Remax atende esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura, limpa fossa e hidrojateamento em Itapirapuã Paulista."
+			    },
+			    {
+			      "pergunta": "A Remax oferece hidrojateamento na zona rural?",
+			      "resposta": "Sim. A Remax oferece hidrojateamento para tubulações em Itapirapuã Paulista, inclusive em imóveis rurais. A equipe avalia o problema informado."
+			    },
+			    {
+			      "pergunta": "O orçamento em Itapirapuã Paulista é grátis?",
+			      "resposta": "Sim. O orçamento é grátis, o atendimento funciona 24 horas e não há taxa de deslocamento. Fale pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
 			}
 ]
