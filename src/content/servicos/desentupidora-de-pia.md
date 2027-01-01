@@ -1,7 +1,7 @@
 ---
 seoTitle: "Desentupidora de Pia em Registro SP"
 description: "Desentupidora de pia em Registro e Vale do Ribeira. Limpeza de canos sem sujeira, atendimento 24h e orçamento grátis."
-h1: "Desentupidora de Pia."
+h1: "Desentupidora de Pia"
 resumo: "Fazemos a limpeza dos canos sem sujeira, com agilidade e atendimento 24 horas."
 ordem: 3
 destaqueHome: true
