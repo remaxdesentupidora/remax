@@ -3,7 +3,7 @@ title: "Hidrojateamento no Vale do Ribeira: quando a máquina rotativa não reso
 seoTitle: "Hidrojateamento no Vale do Ribeira"
 description: "A máquina rotativa não resolveu no Vale do Ribeira? Saiba quando o hidrojateamento resolve, como funciona e quando chamar a Remax 24h: (13) 99620-2540."
 pubDate: 2027-01-01
-imagem: "../assets/images/chave-encanamento.jpg"
+imagem: "../../assets/images/chave-encanamento.jpg"
 imagemAlt: "Ferramenta de encanamento usada em desentupimento no Vale do Ribeira"
 servicoRelacionado: "desentupidora-de-esgoto"
 ---
