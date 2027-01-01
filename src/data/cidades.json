@@ -542,5 +542,221 @@
         "resposta": "Sim. A Remax atende condomínios da orla e da área continental de São Vicente, com desentupimento de colunas de esgoto, hidrojateamento e limpeza de caixa de gordura coletiva. Síndicos e administradoras podem pedir o atendimento direto no WhatsApp (13) 99620-2540, informando o condomínio, o bairro e o problema."
       }
     ]
+  },
+  {
+			  "id": "guaruja",
+			  "nome": "Guarujá",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Pitangueiras",
+			    "Enseada",
+			    "Astúrias",
+			    "Tombo",
+			    "Pernambuco"
+			  ],
+			  "foto": "../assets/images/ralo-banheiro-antes-2.jpg",
+			  "metaDescription": "Desentupidora no Guarujá 24 horas: esgoto, pia, ralo, caixa de gordura, limpa fossa e hidrojateamento na Enseada, Pitangueiras e Astúrias. Orçamento grátis.",
+			  "introLocal": [
+			    "A Desentupidora Remax atende Guarujá 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Para solicitar atendimento, fale pelo WhatsApp (13) 99620-2540 e informe o bairro e o problema.",
+			    "Pitangueiras, Enseada, Astúrias, Tombo e Pernambuco reúnem diferentes perfis de imóveis, entre residências, condomínios e casas de veraneio. Na temporada, o uso mais intenso dos imóveis pode fazer um entupimento em pia, ralo, vaso ou rede de esgoto atrapalhar a rotina de moradores, visitantes e equipes de condomínio.",
+			    "A equipe atende chamados de desentupimento e hidrojateamento, além de limpeza de caixa de gordura e limpa fossa. O serviço indicado depende do ponto do problema: uma pia com escoamento lento pede avaliação diferente de um ralo, de um vaso sanitário ou de uma obstrução na rede de esgoto."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Condomínios e temporada em Pitangueiras e Enseada",
+			      "texto": "Pitangueiras e Enseada recebem moradores e visitantes em condomínios de veraneio. Nos períodos de maior ocupação, o uso concentrado de cozinhas, banheiros e redes compartilhadas torna importante identificar se a obstrução está na pia, no ralo, no vaso ou no esgoto do condomínio."
+			    },
+			    {
+			      "titulo": "Astúrias e Tombo: atenção aos ralos",
+			      "texto": "Em imóveis de Astúrias e Tombo, o ralo do banheiro e os pontos de escoamento da casa podem apresentar lentidão ou obstrução durante a estadia. A avaliação do local ajuda a distinguir um bloqueio no próprio ralo de um problema que também afeta a tubulação."
+			    },
+			    {
+			      "titulo": "Casas de veraneio em Pernambuco",
+			      "texto": "Casas de veraneio em Pernambuco podem alternar períodos de uso e de imóvel fechado. Ao chegar para a temporada, vale observar pia, vaso e ralos; quando há retorno ou escoamento parado, a equipe pode avaliar a tubulação e indicar o desentupimento ou hidrojateamento adequado."
+			    },
+			    {
+			      "titulo": "Caixa de gordura e fossa",
+			      "texto": "Condomínios, residências e imóveis de temporada também podem precisar de limpeza de caixa de gordura ou de fossa. O limpa fossa atende essa necessidade específica, enquanto a caixa de gordura deve ser verificada quando há acúmulo e dificuldade de escoamento na cozinha."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Esgoto obstruído em residência ou condomínio",
+			    "Pia de cozinha com escoamento lento",
+			    "Ralo de banheiro entupido em imóvel de temporada",
+			    "Vaso sanitário com dificuldade de escoamento",
+			    "Caixa de gordura acumulada em cozinha de uso intenso",
+			    "Necessidade de limpa fossa ou hidrojateamento"
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende Pitangueiras, Enseada, Astúrias, Tombo e Pernambuco?",
+			      "resposta": "Sim. Atendemos esses bairros do Guarujá 24 horas. Envie uma mensagem pelo WhatsApp (13) 99620-2540 com o bairro e uma descrição do problema para solicitar atendimento."
+			    },
+			    {
+			      "pergunta": "Vocês atendem condomínios de veraneio durante a temporada?",
+			      "resposta": "Sim. A Remax atende condomínios e imóveis de temporada no Guarujá com desentupimento de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura e hidrojateamento."
+			    },
+			    {
+			      "pergunta": "Fazem limpa fossa no Guarujá?",
+			      "resposta": "Sim. A Remax oferece limpa fossa no Guarujá. Para consultar o serviço para o seu imóvel, informe o bairro pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Vocês limpam caixa de gordura em imóveis do Guarujá?",
+			      "resposta": "Sim. A limpeza de caixa de gordura está entre os serviços oferecidos. O orçamento é grátis; fale pelo WhatsApp (13) 99620-2540 e descreva a situação."
+			    },
+			    {
+			      "pergunta": "Quando o hidrojateamento pode ser necessário?",
+			      "resposta": "O hidrojateamento é um dos serviços oferecidos para problemas na tubulação de esgoto. A equipe avalia o ponto da obstrução para indicar o atendimento adequado."
+			    },
+			    {
+			      "pergunta": "O orçamento e o deslocamento são cobrados?",
+			      "resposta": "O orçamento é grátis e não há taxa de deslocamento. Para solicitar uma avaliação, chame a Remax pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
+			},
+			{
+			  "id": "cubatao",
+			  "nome": "Cubatão",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Jardim Casqueiro",
+			    "Vila Nova"
+			  ],
+			  "foto": "../assets/images/atendimento-cliente.png",
+			  "metaDescription": "Desentupidora em Cubatão 24 horas: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento no Centro e Jardim Casqueiro. Orçamento grátis.",
+			  "introLocal": [
+			    "A Desentupidora Remax atende Cubatão 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Para pedir atendimento, chame no WhatsApp (13) 99620-2540.",
+			    "No Centro, no Jardim Casqueiro e na Vila Nova, as condições dos imóveis e das tubulações podem variar. A umidade e as redes antigas pedem atenção a sinais como escoamento lento, retorno de água e mau cheiro, especialmente quando mais de um ponto da casa apresenta o mesmo problema.",
+			    "A avaliação identifica se a obstrução está na pia, no ralo, no vaso sanitário ou na rede de esgoto. A Remax também oferece limpeza de caixa de gordura, limpa fossa e hidrojateamento; informe o bairro e os sintomas para direcionar o atendimento ao problema relatado."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Centro e redes antigas",
+			      "texto": "No Centro de Cubatão, imóveis com redes antigas podem apresentar lentidão ou obstruções em diferentes pontos. Quando pia, vaso e ralos têm sintomas ao mesmo tempo, é importante verificar se a dificuldade está na ligação do imóvel ou na rede de esgoto."
+			    },
+			    {
+			      "titulo": "Umidade nas tubulações",
+			      "texto": "A umidade é uma característica local que pode acompanhar o uso diário das instalações. Se o escoamento mudar ou surgir retorno, observar quando e onde o problema aparece ajuda a equipe a avaliar a pia, o ralo, o vaso sanitário ou a tubulação de esgoto."
+			    },
+			    {
+			      "titulo": "Jardim Casqueiro e Vila Nova",
+			      "texto": "No Jardim Casqueiro e na Vila Nova, casas e estabelecimentos podem precisar de desentupimento em pontos diferentes da instalação. O chamado pode envolver ralo, pia, vaso sanitário ou esgoto; a avaliação orienta qual serviço é pertinente."
+			    },
+			    {
+			      "titulo": "Áreas próximas às encostas e zonas industriais",
+			      "texto": "Em áreas próximas às encostas e às zonas industriais de Cubatão, a umidade e as redes antigas fazem parte do contexto local. Para caixa de gordura cheia, fossa que precisa de limpeza ou obstrução de esgoto, a Remax oferece limpeza de caixa de gordura, limpa fossa e hidrojateamento."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Esgoto com escoamento lento em rede antiga",
+			    "Pia de cozinha entupida",
+			    "Ralo com água acumulada",
+			    "Vaso sanitário com dificuldade de escoamento",
+			    "Caixa de gordura precisando de limpeza",
+			    "Necessidade de limpa fossa ou hidrojateamento"
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende o Centro, o Jardim Casqueiro e a Vila Nova?",
+			      "resposta": "Sim. Atendemos esses bairros de Cubatão 24 horas. Informe o bairro e o problema pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "Atendem entupimentos em redes antigas de Cubatão?",
+			      "resposta": "Sim. A Remax atende desentupimentos de esgoto e de pontos internos, como pia, ralo e vaso sanitário. A avaliação considera onde o escoamento está comprometido."
+			    },
+			    {
+			      "pergunta": "Fazem hidrojateamento em Cubatão?",
+			      "resposta": "Sim. O hidrojateamento está entre os serviços oferecidos para tubulações de esgoto. A equipe avalia o problema para indicar o serviço adequado."
+			    },
+			    {
+			      "pergunta": "Vocês fazem limpa fossa em Cubatão?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Cubatão. Consulte o atendimento pelo WhatsApp (13) 99620-2540 e informe o bairro."
+			    },
+			    {
+			      "pergunta": "A caixa de gordura pode ser limpa pela Remax?",
+			      "resposta": "Sim. A Remax oferece limpeza de caixa de gordura em Cubatão, além de desentupimento de pia, ralo, vaso e esgoto."
+			    },
+			    {
+			      "pergunta": "O orçamento tem custo ou há taxa de deslocamento?",
+			      "resposta": "O orçamento é grátis e não há taxa de deslocamento. O atendimento funciona 24 horas; fale pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
+			},
+			{
+			  "id": "itanhaem",
+			  "nome": "Itanhaém",
+			  "uf": "SP",
+			  "sede": false,
+			  "pagina": true,
+			  "bairros": [
+			    "Centro",
+			    "Suarão",
+			    "Gaivota",
+			    "Cibratel"
+			  ],
+			  "foto": "../assets/images/ralo-banheiro-antes-2.jpg",
+			  "metaDescription": "Desentupidora em Itanhaém 24 horas: esgoto, pia, ralo, caixa de gordura, limpa fossa e hidrojateamento no Centro, Suarão e Gaivota. Orçamento grátis.",
+			  "introLocal": [
+			    "A Desentupidora Remax atende Itanhaém 24 horas com desentupimento de esgoto, pia, ralo e vaso sanitário, limpeza de caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis e não há taxa de deslocamento. Peça atendimento pelo WhatsApp (13) 99620-2540 e informe o bairro.",
+			    "O Centro, Suarão, Gaivota e Cibratel têm imóveis usados como residência e casas de veraneio. Nos períodos de temporada, o aumento do uso pode revelar entupimentos em pias, ralos, vasos e redes de esgoto; em casas que ficam fechadas, o problema pode ser notado quando os moradores ou visitantes retornam.",
+			    "Em bairros mais afastados, algumas propriedades utilizam fossa e podem precisar de limpa fossa. A Remax também atende obstruções de esgoto com hidrojateamento e oferece limpeza de caixa de gordura. A avaliação do local ajuda a separar uma obstrução pontual de uma necessidade de manutenção da fossa."
+			  ],
+			  "contextoLocal": [
+			    {
+			      "titulo": "Centro e imóveis de uso cotidiano",
+			      "texto": "No Centro de Itanhaém, o uso diário de cozinhas e banheiros pode resultar em pia, ralo ou vaso sanitário com escoamento lento. Se o problema atingir mais de um ponto, vale verificar também a tubulação de esgoto."
+			    },
+			    {
+			      "titulo": "Suarão e Cibratel na temporada",
+			      "texto": "Suarão e Cibratel incluem casas de veraneio que têm períodos de ocupação mais intensa. Na chegada à casa, observar pias, ralos e vasos ajuda a identificar cedo um entupimento antes que ele interfira no uso do imóvel."
+			    },
+			    {
+			      "titulo": "Gaivota e casas de temporada",
+			      "texto": "Em Gaivota, como em outras áreas de Itanhaém, casas de temporada podem alternar períodos fechadas e de maior uso. Quando há retorno ou água parada, a equipe pode avaliar se a obstrução está no ralo, na pia, no vaso ou na rede de esgoto."
+			    },
+			    {
+			      "titulo": "Fossas em bairros mais afastados",
+			      "texto": "Em bairros mais afastados de Itanhaém, há imóveis com fossa. Quando os sinais indicam que ela precisa de limpeza, o limpa fossa é o serviço pertinente; uma obstrução na tubulação de esgoto pode exigir avaliação e hidrojateamento."
+			    }
+			  ],
+			  "problemasComuns": [
+			    "Esgoto obstruído em casa de temporada",
+			    "Pia de cozinha com escoamento lento",
+			    "Ralo entupido após período sem uso",
+			    "Vaso sanitário com dificuldade de escoamento",
+			    "Caixa de gordura precisando de limpeza",
+			    "Fossa cheia em imóvel de bairro mais afastado"
+			  ],
+			  "faqLocal": [
+			    {
+			      "pergunta": "A Remax atende o Centro, Suarão, Gaivota e Cibratel?",
+			      "resposta": "Sim. Atendemos esses bairros de Itanhaém 24 horas. Para solicitar atendimento, envie uma mensagem pelo WhatsApp (13) 99620-2540 e informe o bairro."
+			    },
+			    {
+			      "pergunta": "Vocês atendem casas de veraneio durante a temporada?",
+			      "resposta": "Sim. A Remax atende casas de veraneio em Itanhaém com desentupimento de esgoto, pia, ralo e vaso sanitário, além de limpeza de caixa de gordura, limpa fossa e hidrojateamento."
+			    },
+			    {
+			      "pergunta": "Fazem limpa fossa em bairros mais afastados?",
+			      "resposta": "Sim. A Remax oferece limpa fossa em Itanhaém, inclusive para imóveis em bairros mais afastados. Informe a localização pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "A Remax limpa caixa de gordura em Itanhaém?",
+			      "resposta": "Sim. A limpeza de caixa de gordura está entre os serviços oferecidos em Itanhaém. O orçamento é grátis; entre em contato pelo WhatsApp (13) 99620-2540."
+			    },
+			    {
+			      "pergunta": "O hidrojateamento é oferecido em Itanhaém?",
+			      "resposta": "Sim. A Remax oferece hidrojateamento para atendimento de tubulações de esgoto. A equipe avalia os sinais informados para direcionar o serviço."
+			    },
+			    {
+			      "pergunta": "O atendimento é 24 horas e há taxa de deslocamento?",
+			      "resposta": "O atendimento é 24 horas, o orçamento é grátis e não há taxa de deslocamento. Chame a Remax pelo WhatsApp (13) 99620-2540."
+			    }
+			  ]
   }
 ]
