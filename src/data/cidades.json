@@ -324,5 +324,223 @@
 		"sede": false,
 		"pagina": true,
 		"tempoChegada": "cerca de 1 hora"
-	}
+  },
+  {
+    "id": "praia-grande",
+    "nome": "Praia Grande",
+    "uf": "SP",
+    "sede": false,
+    "pagina": true,
+    "bairros": [
+      "Boqueirão",
+      "Guilhermina",
+      "Canto do Forte",
+      "Solemar",
+      "Ocian",
+      "Tupi",
+      "Aviação",
+      "Caiçara",
+      "Vila Mirim",
+      "Sítio do Campo",
+      "Vila Sônia",
+      "Real"
+    ],
+    "foto": "../assets/images/ralo-banheiro-antes-1.jpg",
+    "metaDescription": "Desentupidora em Praia Grande 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis e sem taxa de deslocamento.",
+    "introLocal": [
+      "Sim. A Desentupidora Remax atende Praia Grande 24 horas, todos os dias, com desentupimento de esgoto, pia, ralo, vaso sanitário, caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis, não há taxa de deslocamento e o contato é direto pelo WhatsApp (13) 99620-2540: você descreve o problema, recebe a orientação e agenda o atendimento no bairro onde estiver, do Boqueirão ao Solemar.",
+      "Praia Grande é a cidade da Baixada Santista que mais cresceu nas últimas décadas e tem um dos maiores números de casas de veraneio do litoral de São Paulo. São mais de 20 quilômetros de praias, do Canto do Forte ao Solemar, com uma orla cheia de prédios e quiosques, e, atrás da orla, bairros de casas como a Vila Mirim, o Sítio do Campo, a Vila Sônia e a Caiçara. Essa combinação cria dois ritmos de entupimento: na temporada, de dezembro a fevereiro e nos feriados, a cidade lota e a rede de esgoto trabalha no limite; fora da temporada, muitas casas ficam fechadas por semanas e o entupimento só aparece quando o morador chega para o fim de semana.",
+      "A casa de veraneio parada é o caso mais comum de Praia Grande. Com a casa fechada, a água parada na tubulação resseca a gordura, o sabão e os resíduos grudados nas paredes dos canos. Na chegada, o primeiro banho e a primeira descarga empurram esse material ressecado e o ralo ou o vaso entope. Soma-se a areia da praia, que vai para o ralo do banheiro e do tanque, e o cabelo acumulado no ralo. Por isso, em Praia Grande, o desentupimento começa com o diagnóstico do ponto exato da obstrução e, quando a sujeira está grudada na tubulação, o hidrojateamento limpa o cano por dentro sem quebrar piso ou parede."
+    ],
+    "contextoLocal": [
+      { "titulo": "Casa de veraneio fechada fora da temporada",
+        "texto": "Muitas casas de Praia Grande passam semanas ou meses fechadas fora da temporada. Nesse período, a tubulação seca, a gordura endurece, o sabão forma crosta e os resíduos grudados nas paredes dos canos viram uma obstrução pronta para fechar a passagem. O morador descobre o problema ao chegar: o vaso demora para esvaziar, o ralo borbulha e o cheiro de esgoto aparece no banheiro. Nesses casos, o desentupimento comum pode não bastar, porque a obstrução está grudada na tubulação: o hidrojateamento lava o cano por dentro e devolve a vazão normal antes do próximo fim de semana." },
+      { "titulo": "Temporada, Réveillon e feriados: a rede no limite",
+        "texto": "De dezembro a fevereiro, no Réveillon, no Carnaval e nos feriados prolongados, Praia Grande recebe um volume de visitantes que multiplica o uso da rede de esgoto. Condomínios e prédios da orla, do Boqueirão à Guilhermina, ficam lotados: mais banhos, mais descargas, mais gordura na pia e mais cabelo no ralo, tudo ao mesmo tempo. A coluna do prédio, dimensionada para o uso normal, entope com mais frequência, e a caixa de gordura dos restaurantes e quiosques transborda. A Remax atende condomínios, prédios e comércios de Praia Grande na temporada, com hidrojateamento de colunas e limpeza de caixa de gordura." },
+      { "titulo": "Boqueirão, Guilhermina, Canto do Forte e Solemar",
+        "texto": "Os bairros da orla concentram os prédios e os comércios de Praia Grande. No Boqueirão e na Guilhermina ficam o comércio e os restaurantes mais movimentados; o Canto do Forte tem uma orla mais tranquila e o Solemar é um dos bairros de veraneio mais conhecidos da cidade. Em todos eles, os entupimentos mais comuns são o da pia da cozinha, com gordura, e o do ralo do banheiro, com cabelo e areia da praia. A Remax atende os bairros da orla e os quiosques com desentupimento de pia, ralo, vaso e esgoto, e limpa a caixa de gordura de restaurantes e lanchonetes." },
+      { "titulo": "Bairros do interior: fossas e casas térreas",
+        "texto": "Atrás da orla, bairros como o Sítio do Campo, a Vila Sônia, a Caiçara, a Vila Mirim e o Ocian têm muitas casas térreas, e parte delas usa fossa séptica. A fossa precisa de limpeza periódica: quando ela enche, o vaso demora para esvaziar, o ralo borbulha, surge mau cheiro no quintal e a água pode voltar no banheiro. A Remax faz limpa fossa em Praia Grande e orienta o morador sobre os sinais de fossa cheia, para que a limpeza seja feita antes do transbordamento." }
+    ],
+    "problemasComuns": [
+      "Vaso sanitário entupido em casa de veraneio",
+      "Pia de cozinha entupida com gordura",
+      "Ralo de banheiro entupido com areia e cabelo",
+      "Entupimento de esgoto em condomínio",
+      "Fossa séptica cheia",
+      "Caixa de gordura cheia em restaurante"
+    ],
+    "faqLocal": [
+      {
+        "pergunta": "A Remax atende todos os bairros de Praia Grande?",
+        "resposta": "Sim. A Remax atende o Boqueirão, a Guilhermina, o Canto do Forte, o Solemar, o Ocian, o Tupi, a Aviação, a Caiçara, a Vila Mirim, o Sítio do Campo, a Vila Sônia e o Real, 24 horas por dia. Para pedir atendimento, envie uma mensagem no WhatsApp (13) 99620-2540 informando o bairro e o problema."
+      },
+      {
+        "pergunta": "Cheguei na casa de veraneio e o vaso e o ralo estão entupidos. Vocês atendem?",
+        "resposta": "Sim, esse é o caso mais comum de Praia Grande. Com a casa fechada por semanas, a gordura endurece e os resíduos grudam na tubulação, e o entupimento aparece na primeira descarga ou no primeiro banho. A equipe localiza o ponto da obstrução e, quando a sujeira está grudada no cano, usa o hidrojateamento para lavar a tubulação por dentro, sem quebrar piso ou parede."
+      },
+      {
+        "pergunta": "Vocês atendem condomínios em Praia Grande na temporada e no Réveillon?",
+        "resposta": "Sim. Na temporada, os condomínios e prédios da orla ficam lotados e as colunas de esgoto entopem com mais frequência. A Remax atende condomínios do Boqueirão, da Guilhermina, do Canto do Forte e do Solemar com desentupimento de colunas, hidrojateamento e limpeza de caixa de gordura coletiva. Síndicos e administradoras podem pedir o atendimento direto no WhatsApp (13) 99620-2540."
+      },
+      {
+        "pergunta": "Vocês fazem limpa fossa em Praia Grande?",
+        "resposta": "Sim. A Remax faz limpa fossa em casas térreas de bairros como o Sítio do Campo, a Vila Sônia, a Caiçara e a Vila Mirim. Os sinais de fossa cheia são vaso demorando para esvaziar, ralo borbulhando, mau cheiro no quintal e água voltando no banheiro. Nesse caso, não adianta desentupir o vaso: é a fossa que precisa de limpeza."
+      },
+      {
+        "pergunta": "A areia da praia entope o ralo do banheiro?",
+        "resposta": "Sim. A areia que volta da praia vai para o ralo do banheiro e do tanque e se acumula com o cabelo e o sabão, formando uma obstrução pesada que a água não empurra. O ideal é enxaguar os pés e o corpo no chuveiro externo ou na ducha da área de serviço antes de entrar, e limpar o ralo com frequência. Quando o ralo já está entupido, a Remax desentope e, se a areia estiver grudada na tubulação, usa o hidrojateamento para lavar o cano por dentro."
+      },
+      {
+        "pergunta": "Vocês limpam caixa de gordura de restaurante e quiosque em Praia Grande?",
+        "resposta": "Sim. A Remax limpa caixas de gordura de restaurantes, quiosques, lanchonetes e bares do Boqueirão, da Guilhermina, do Canto do Forte e do Solemar. A limpeza remove a gordura acumulada e, quando a tubulação já está com gordura grudada nas paredes, o hidrojateamento completa o serviço. O ideal é limpar a caixa de gordura com regularidade, antes que a gordura transborde para o esgoto do seu estabelecimento em Praia Grande."
+      }
+    ]
+  },
+  {
+    "id": "santos",
+    "nome": "Santos",
+    "uf": "SP",
+    "sede": false,
+    "pagina": true,
+    "bairros": [
+      "Gonzaga",
+      "Boqueirão",
+      "Ponta da Praia",
+      "Aparecida",
+      "Embaré",
+      "Pompeia",
+      "José Menino",
+      "Campo Grande",
+      "Marapé",
+      "Macuco",
+      "Vila Mathias",
+      "Centro",
+      "Valongo",
+      "Estuário"
+    ],
+    "foto": "../assets/images/desentupidor-pia.jpg",
+    "metaDescription": "Desentupidora em Santos 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis e sem taxa de deslocamento.",
+    "introLocal": [
+      "Sim. A Desentupidora Remax atende Santos 24 horas, todos os dias, com desentupimento de esgoto, pia, ralo, vaso sanitário, caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis, não há taxa de deslocamento e o contato é direto pelo WhatsApp (13) 99620-2540: você descreve o problema, recebe a orientação e agenda o atendimento no bairro onde estiver, do Gonzaga à Ponta da Praia.",
+      "Santos é a maior cidade da Baixada Santista e concentra situações que pedem um desentupimento diferente do de uma cidade pequena. Na orla, do José Menino à Ponta da Praia, há prédios altos e antigos cujas colunas de esgoto são compartilhadas por muitos apartamentos: quando uma coluna entope, o problema aparece em vários andares ao mesmo tempo, com retorno de água no ralo, mau cheiro e vaso demorando para esvaziar. No Centro, no Valongo e na Vila Mathias, os imóveis antigos têm tubulações de ferro fundido e cerâmica, materiais que acumulam ferrugem, gordura e incrustação ao longo de décadas e estreitam a passagem da água até fechar de vez.",
+      "A cidade também convive com os canais de drenagem projetados por Saturnino de Brito, do canal 1 ao canal 7, que cortam os bairros da orla e do Centro. Em chuvas fortes de verão, combinadas com a maré alta, a rede de drenagem trabalha no limite e o esgoto pode voltar por ralos e vasos de imóveis em ruas mais baixas, garagens subterrâneas e subsolos de prédios. Por isso, em Santos, o desentupimento começa com o diagnóstico do ponto exato do entupimento e, quando a obstrução está na rede ou na coluna, o hidrojateamento é o caminho para limpar a tubulação por dentro sem quebrar piso ou parede."
+    ],
+    "contextoLocal": [
+      { "titulo": "Os canais e as chuvas de verão",
+        "texto": "Santos foi uma das primeiras cidades do Brasil a ganhar um sistema planejado de canais de drenagem, que até hoje escoa a água da chuva dos bairros para o mar. O sistema funciona bem, mas chuvas intensas de verão, somadas à maré alta, deixam a rede sob pressão: a água demora a escoar, os ralos das ruas ficam cheios e, em imóveis com a saída de esgoto em nível baixo, o retorno acontece pelo vaso e pelo ralo do banheiro. Quando a água volta suja, não adianta insistir em usar a descarga ou o chuveiro: é preciso interromper o uso, evitar contato com a água e chamar o desentupimento para localizar a obstrução e liberar a passagem." },
+      { "titulo": "Prédios antigos, colunas compartilhadas e maresia",
+        "texto": "Boa parte dos prédios do Gonzaga, do Boqueirão, do Embaré, da Aparecida e da Ponta da Praia foi construída há décadas, e a maresia acelera o desgaste das tubulações e das ferragens. A gordura da pia, os restos de comida, o cabelo e os produtos de limpeza se acumulam nas paredes internas dos canos e formam crostas que reduzem o diâmetro da coluna. Em um prédio, isso não afeta só um apartamento: a coluna é coletiva, e o entupimento de um trecho pode provocar retorno nos andares de baixo e lentidão nos de cima. O hidrojateamento com água em alta pressão remove essa crosta sem abrir a coluna e devolve a vazão normal ao prédio." },
+      { "titulo": "Comércio, restaurantes e quiosques da orla",
+        "texto": "O Gonzaga é o polo de comércio de Santos, e a orla concentra restaurantes, lanchonetes, quiosques e bares que trabalham com fritura e preparo de alimentos todos os dias. Nesses estabelecimentos, a caixa de gordura recebe um volume alto de resíduos e precisa de limpeza regular: quando ela transborda, a gordura vai para a tubulação, endurece e entope o esgoto da cozinha e do banheiro do salão. A Remax limpa caixas de gordura e desentope pias e ralos de comércios, restaurantes e quiosques, com hidrojateamento para remover a gordura grudada nas paredes dos canos." },
+      { "titulo": "Morros, casas com fossa e rede antiga",
+        "texto": "Nos morros de Santos, como o Morro do São Bento e o Morro da Nova Cintra, e em trechos de bairros mais antigos, há imóveis que usam fossa séptica em vez de ligação direta com a rede coletora. A fossa precisa de limpeza periódica: quando ela enche, o vaso demora para esvaziar, o ralo borbulha e surge mau cheiro no quintal e dentro de casa. A Remax faz limpa fossa em Santos e orienta o morador sobre os sinais de que a fossa está cheia, para que a limpeza aconteça antes do transbordamento." }
+    ],
+    "problemasComuns": [
+      "Entupimento de esgoto em prédio antigo",
+      "Retorno de esgoto em garagem subterrânea",
+      "Pia de cozinha entupida com gordura",
+      "Ralo de banheiro entupido",
+      "Vaso sanitário entupido",
+      "Caixa de gordura cheia em restaurante"
+    ],
+    "faqLocal": [
+      {
+        "pergunta": "A Remax atende todos os bairros de Santos?",
+        "resposta": "Sim. A Remax atende o Gonzaga, o Boqueirão, a Ponta da Praia, a Aparecida, o Embaré, a Pompeia, o José Menino, o Campo Grande, o Marapé, o Macuco, a Vila Mathias, o Centro, o Valongo e o Estuário, 24 horas por dia. Para pedir atendimento, envie uma mensagem no WhatsApp (13) 99620-2540 informando o bairro e o problema."
+      },
+      {
+        "pergunta": "Vocês desentopem coluna de esgoto de prédio em Santos?",
+        "resposta": "Sim. O entupimento de coluna coletiva é um dos atendimentos mais comuns na orla de Santos. A equipe localiza o trecho obstruído e usa o hidrojateamento, que limpa a coluna por dentro com água em alta pressão, sem quebrar piso ou parede. Depois do serviço, vale orientar os moradores a não jogar gordura, restos de comida e objetos no vaso e na pia, porque a coluna é compartilhada por todos os apartamentos."
+      },
+      {
+        "pergunta": "Choveu forte e o esgoto voltou pelo ralo. O que eu faço?",
+        "resposta": "Interrompa o uso da descarga, do chuveiro e da pia, evite contato com a água que voltou e não jogue produto químico no ralo, porque ele não resolve a obstrução e pode danificar a tubulação. Em Santos, o retorno costuma estar ligado à chuva forte combinada com a maré alta e a uma obstrução na rede. Chame a Remax no WhatsApp (13) 99620-2540 para localizar o ponto do entupimento e liberar a passagem."
+      },
+      {
+        "pergunta": "Vocês limpam caixa de gordura de restaurante, quiosque e lanchonete?",
+        "resposta": "Sim. A Remax limpa caixas de gordura de restaurantes, quiosques, lanchonetes e bares do Gonzaga, da orla e do Centro de Santos. A limpeza remove a gordura acumulada e, quando a tubulação já está com gordura grudada nas paredes, o hidrojateamento completa o serviço. O ideal é limpar a caixa de gordura com regularidade, antes que ela transborde para o esgoto."
+      },
+      {
+        "pergunta": "Vocês fazem limpa fossa em Santos?",
+        "resposta": "Sim. A Remax faz limpa fossa em imóveis dos morros e de trechos de bairros de Santos que usam fossa séptica. Os sinais de fossa cheia são vaso demorando para esvaziar, ralo borbulhando, mau cheiro no quintal e água voltando no banheiro. Nesse caso, não adianta desentupir o vaso: é a fossa que precisa de limpeza."
+      },
+      {
+        "pergunta": "O hidrojateamento resolve entupimento que volta sempre?",
+        "resposta": "Na maioria dos casos, sim. O entupimento que volta sempre geralmente é causado por crosta de gordura e incrustação grudada na parede interna do cano, que o desentupimento comum não remove por completo. O hidrojateamento lava a tubulação por dentro com água em alta pressão e devolve o diâmetro original do cano. Em prédios antigos de Santos, esse é o serviço indicado quando o mesmo ralo ou vaso entope várias vezes."
+      }
+    ]
+  },
+  {
+    "id": "sao-vicente",
+    "nome": "São Vicente",
+    "uf": "SP",
+    "sede": false,
+    "pagina": true,
+    "bairros": [
+      "Centro",
+      "Itararé",
+      "Cidade Náutica",
+      "Parque Bitaru",
+      "Gonzaguinha",
+      "Boa Vista",
+      "Vila Margarida",
+      "Japuí",
+      "Vila Voturuá",
+      "Catiapoã",
+      "Parque São Vicente",
+      "Samaritá"
+    ],
+    "foto": "../assets/images/chave-encanamento.jpg",
+    "metaDescription": "Desentupidora em São Vicente 24h: esgoto, pia, ralo, vaso, caixa de gordura, limpa fossa e hidrojateamento. Orçamento grátis e sem taxa de deslocamento.",
+    "introLocal": [
+      "Sim. A Desentupidora Remax atende São Vicente 24 horas, todos os dias, com desentupimento de esgoto, pia, ralo, vaso sanitário, caixa de gordura, limpa fossa e hidrojateamento. O orçamento é grátis, não há taxa de deslocamento e o contato é direto pelo WhatsApp (13) 99620-2540: você descreve o problema, recebe a orientação e agenda o atendimento no bairro onde estiver, do Centro à Cidade Náutica.",
+      "São Vicente foi a primeira cidade fundada no Brasil e carrega essa história nas ruas do Centro, nos casarões antigos e nas igrejas da área histórica. Ao mesmo tempo, é uma cidade de praia: o Itararé e a Gonzaguinha concentram apartamentos, quiosques e restaurantes na orla, e o Parque Bitaru e a Cidade Náutica, na área continental, reúnem casas e condomínios que cresceram nas últimas décadas. Essa mistura faz o desentupimento de São Vicente variar muito de um bairro para outro: no Centro, o problema costuma estar na tubulação antiga; na orla, na gordura dos comércios e nas colunas dos prédios; na área continental, na fossa e na rede de casas térreas.",
+      "A cidade também sofre com as chuvas de verão e com a maré: as ruas mais baixas do Centro e da orla alagam, os ralos ficam cheios e o esgoto pode voltar pelo vaso e pelo ralo do banheiro. Em dias assim, o primeiro passo é interromper o uso da água dentro de casa e chamar o desentupimento para localizar a obstrução. A Remax atende emergências em São Vicente a qualquer hora, inclusive de madrugada, em fins de semana e feriados, e usa o hidrojateamento para limpar a tubulação por dentro quando a obstrução está na rede ou na coluna."
+    ],
+    "contextoLocal": [
+      { "titulo": "O Centro histórico e as tubulações antigas",
+        "texto": "As ruas do Centro de São Vicente guardam casarões e imóveis antigos, com tubulações de ferro fundido e cerâmica instaladas há décadas. Com o tempo, a ferrugem e a gordura formam crostas nas paredes internas dos canos e estreitam a passagem da água, até que a pia, o ralo ou o vaso entope de vez. Em imóveis antigos, o entupimento raramente é um objeto: é o acúmulo de anos de uso. O hidrojateamento remove essa crosta sem quebrar piso ou parede e devolve a vazão original à tubulação." },
+      { "titulo": "Itararé, Gonzaguinha e a orla",
+        "texto": "A orla de São Vicente, com as praias do Itararé e da Gonzaguinha, concentra apartamentos de temporada, restaurantes, quiosques e bares. No verão e nos feriados, o uso da rede dispara: mais gente no apartamento significa mais gordura na pia, mais cabelo no ralo e mais descarga no vaso, e a coluna do prédio sente o aumento. Nos comércios da orla, a caixa de gordura trabalha cheia e precisa de limpeza regular, porque a gordura que transborda endurece na tubulação e entope o esgoto da cozinha. A Remax atende prédios, comércios e quiosques da orla com desentupimento e hidrojateamento." },
+      { "titulo": "Cidade Náutica e Parque Bitaru: a área continental",
+        "texto": "A Cidade Náutica e o Parque Bitaru ficam na área continental de São Vicente, do outro lado da ponte, e têm perfil diferente da orla: são bairros de casas, condomínios horizontais e comércios de bairro. Em muitas casas, a fossa séptica ainda faz parte da rotina: quando ela enche, o vaso demora para esvaziar, o ralo borbulha e aparece mau cheiro no quintal. A Remax faz limpa fossa na área continental e desentope esgoto, pia, ralo e vaso de casas e condomínios da Cidade Náutica, do Parque Bitaru, do Samaritá e do Parque São Vicente." },
+      { "titulo": "Chuvas, maré e alagamentos",
+        "texto": "São Vicente tem trechos baixos no Centro e na orla que alagam em chuvas fortes de verão, quando a maré alta dificulta o escoamento da água. Nessas horas, o ralo da rua fica cheio, a água demora a descer e o esgoto pode voltar dentro de casa. O retorno de esgoto depois da chuva é sinal de obstrução na rede ou de sobrecarga da drenagem, e não deve ser tratado com produto químico, que não dissolve a obstrução e pode danificar o cano. O correto é interromper o uso da água, evitar contato com a água suja e chamar a Remax para localizar o ponto do entupimento." }
+    ],
+    "problemasComuns": [
+      "Entupimento de esgoto em casa antiga",
+      "Vaso sanitário entupido",
+      "Pia de cozinha entupida com gordura",
+      "Ralo de banheiro entupido",
+      "Fossa séptica cheia",
+      "Caixa de gordura cheia em restaurante"
+    ],
+    "faqLocal": [
+      {
+        "pergunta": "A Remax atende todos os bairros de São Vicente?",
+        "resposta": "Sim. A Remax atende o Centro, o Itararé, a Cidade Náutica, o Parque Bitaru, a Gonzaguinha, a Boa Vista, a Vila Margarida, o Japuí, a Vila Voturuá, o Catiapoã, o Parque São Vicente e o Samaritá, 24 horas por dia. Para pedir atendimento, envie uma mensagem no WhatsApp (13) 99620-2540 informando o bairro e o problema."
+      },
+      {
+        "pergunta": "Vocês desentopem esgoto de casa antiga no Centro de São Vicente?",
+        "resposta": "Sim. As casas e os casarões antigos do Centro têm tubulação de ferro fundido e cerâmica, que acumula ferrugem e gordura ao longo de décadas. A equipe localiza o trecho obstruído e usa o hidrojateamento para limpar a tubulação por dentro, sem quebrar piso ou parede. Depois do serviço, o ideal é evitar jogar gordura, restos de comida e objetos no vaso e na pia."
+      },
+      {
+        "pergunta": "Vocês fazem limpa fossa na Cidade Náutica e no Parque Bitaru?",
+        "resposta": "Sim. A Remax faz limpa fossa na área continental de São Vicente, na Cidade Náutica, no Parque Bitaru, no Samaritá e no Parque São Vicente. Os sinais de fossa cheia são vaso demorando para esvaziar, ralo borbulhando, mau cheiro no quintal e água voltando no banheiro. Nesse caso, não adianta desentupir o vaso: é a fossa que precisa de limpeza."
+      },
+      {
+        "pergunta": "Restaurante na orla do Itararé: vocês limpam caixa de gordura?",
+        "resposta": "Sim. A Remax limpa caixas de gordura de restaurantes, quiosques, lanchonetes e bares do Itararé, da Gonzaguinha e de toda a orla de São Vicente. A limpeza remove a gordura acumulada e, quando a tubulação já está com gordura grudada nas paredes, o hidrojateamento completa o serviço. O ideal é limpar a caixa de gordura com regularidade, antes que ela transborde para o esgoto."
+      },
+      {
+        "pergunta": "O esgoto voltou depois da chuva. O que fazer?",
+        "resposta": "Interrompa o uso da descarga, do chuveiro e da pia, evite contato com a água que voltou e não jogue produto químico no ralo, porque ele não resolve a obstrução e pode danificar a tubulação. Em São Vicente, o retorno depois da chuva costuma estar ligado à maré alta e a uma obstrução na rede. Chame a Remax no WhatsApp (13) 99620-2540 para localizar o ponto do entupimento e liberar a passagem."
+      },
+      {
+        "pergunta": "Vocês atendem condomínios e síndicos em São Vicente?",
+        "resposta": "Sim. A Remax atende condomínios da orla e da área continental de São Vicente, com desentupimento de colunas de esgoto, hidrojateamento e limpeza de caixa de gordura coletiva. Síndicos e administradoras podem pedir o atendimento direto no WhatsApp (13) 99620-2540, informando o condomínio, o bairro e o problema."
+      }
+    ]
+  }
 ]
