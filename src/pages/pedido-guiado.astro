@@ -1,17 +1,13 @@
 ---
 import { site } from '../config/site';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Breadcrumb from '../components/Breadcrumb.astro';
-import { getBreadcrumbs } from '../lib/breadcrumbs';
 
 const title = 'Chamar a desentupidora em 30 segundos — Pedido guiado';
 const description =
   'Responda a 4 perguntas e chame a Desentupidora Remax no WhatsApp: atendimento 24 horas no Vale do Ribeira e na Baixada Santista, com orçamento grátis e sem taxa de deslocamento.';
-const breadcrumbs = getBreadcrumbs('/pedido-guiado/');
 ---
 
 <BaseLayout title={title} description={description}>
-  <Breadcrumb items={breadcrumbs} />
   <main class="pedido-guiado-page">
     <section class="pedido-guiado" aria-labelledby="pedido-guiado-titulo">
       <h1 id="pedido-guiado-titulo">{title}</h1>
